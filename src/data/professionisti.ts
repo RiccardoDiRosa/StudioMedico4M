@@ -403,40 +403,42 @@ export const PROFESSIONISTI: Professional[] = [
     title: 'Dr.ssa',
     firstName: 'Barbara',
     lastName: 'Palmieri',
-    role: 'Psicologa e Psicoterapeuta a orientamento psicodinamico',
+    role: 'Psicologa Clinica e Psicoterapeuta psicodinamica',
     category: 'psicologia',
     categoryLabel: 'Psicologia & Psicoterapia',
     phone: '329 1292230',
     photoUrl: '/images/barbarapalmieri.webp',
-    shortDescription: 'Psicologa e psicoterapeuta a orientamento psicodinamico. Percorsi di cura individuali per adulti, adolescenti e bambini, esperienza ventennale a sostegno di minori e famiglie e approccio EMDR per i traumi.',
-    fullBio: 'La Dr.ssa Barbara Palmieri è Psicologa e Psicoterapeuta a orientamento psicodinamico. Presso lo Studio Professionale 4M a Bollate offre percorsi di cura individuali rivolti ad adulti, adolescenti e bambini che si trovano ad affrontare periodi di vita critici e dolorosi, proponendo uno spazio clinico di ascolto e di elaborazione secondo la prospettiva psicodinamica. Nel corso della sua attività professionale ha maturato una solida esperienza nei servizi pubblici, dove gestisce da vent’anni interventi di sostegno dedicati ai minori e alle famiglie. All’interno della pratica clinica e psicoterapeutica utilizza inoltre l’approccio EMDR per il trattamento dei traumi.',
+    shortDescription: 'Psicologa Clinica e Psicoterapeuta psicodinamica con pluriennale esperienza nella tutela dei minori, sostegno alla genitorialità, psicologia clinica e psicoterapia individuale per adulti, adolescenti e bambini. Approccio EMDR.',
+    fullBio: 'La Dr.ssa Barbara Palmieri è Psicologa Clinica e Psicoterapeuta psicodinamica con pluriennale esperienza nell’ambito della tutela dei minori, del sostegno alla genitorialità, della psicologia clinica e della psicoterapia individuale degli adulti nelle diverse fasi di vita e nei momenti di crisi. Opera in contesti istituzionali pubblici e in studi privati, avendo maturato competenze specialistiche nei percorsi di sostegno psicoterapeutico individuale, nella consultazione psicopedagogica e nella conduzione di numerosi gruppi di supporto alla genitorialità nella fascia 0–18 anni. Si occupa inoltre di valutazioni psicodiagnostiche su minori ed è formata in tecniche di intervento sul trauma con approccio EMDR.',
     bioParagraphs: [
-      'La Dr.ssa Barbara Palmieri è Psicologa e Psicoterapeuta a orientamento psicodinamico e svolge la propria attività clinica su appuntamento presso lo Studio Professionale 4M di Bollate.',
-      'Offre percorsi di cura individuali pensati per adulti, adolescenti e bambini che affrontano periodi di vita critici e dolorosi, accompagnando ciascuna persona in un percorso psicoterapeutico calibrato sulle specifiche esigenze della fase di vita attraversata.',
-      'Accanto all’attività clinica individuale, gestisce da vent’anni interventi di sostegno per minori e famiglie all’interno dei servizi pubblici, un’esperienza ventennale che arricchisce il lavoro di presa in carico delle fragilità evolutive, personali e familiari.',
-      'Nella propria pratica clinica utilizza inoltre l’approccio EMDR per il trattamento e l’elaborazione dei traumi.'
+      'La Dr.ssa Barbara Palmieri è Psicologa Clinica e Psicoterapeuta psicodinamica con pluriennale esperienza nell’ambito della tutela dei minori, del sostegno alla genitorialità, della psicologia clinica e della psicoterapia individuale degli adulti nelle diverse fasi di vita e nei momenti di crisi.',
+      'Opera in contesti istituzionali pubblici e in studi privati, avendo maturato competenze specialistiche nei percorsi di sostegno psicoterapeutico individuale, nella consultazione psicopedagogica e nella conduzione di numerosi gruppi di supporto alla genitorialità nella fascia 0–18 anni.',
+      'Si occupa inoltre di valutazioni psicodiagnostiche su minori ed è formata in tecniche di intervento sul trauma con approccio EMDR.'
     ],
     services: [
-      'Percorsi di cura e psicoterapia individuali per adulti che affrontano periodi di vita critici e dolorosi',
-      'Percorsi di cura individuali dedicati ad adolescenti e bambini',
-      'Interventi di sostegno psicologico per minori e famiglie',
-      'Trattamento psicoterapeutico dei traumi con approccio EMDR'
+      'Sostegno Psicologico e Psicoterapia: conduzione di percorsi clinici e psicoterapeutici rivolti ad adulti, adolescenti e bambini per la gestione del disagio emotivo e relazionale',
+      'Tutela dei minori e sostegno genitoriale, osservazioni cliniche e valutazioni psicodiagnostiche nell’età evolutiva e nelle competenze genitoriali',
+      'Consultazione psicopedagogica e conduzione di gruppi di supporto alla genitorialità nella fascia 0–18 anni',
+      'Conduzione di Gruppi: progettazione e facilitazione di gruppi di sostegno, parent training, gruppi di parola per figli di genitori separati, gruppi di auto-aiuto e percorsi all’interno di programmi di prevenzione istituzionale (PIPPI)',
+      'Intervento sul trauma con metodo EMDR'
     ],
     curriculumVitae: {
-      experienceYears: '20 anni di esperienza nei servizi pubblici',
+      experienceYears: 'Esperienza pluriennale in contesti pubblici e privati',
       experiences: [
-        'Attività clinica di Psicologa e Psicoterapeuta per adulti, adolescenti e bambini presso Studio Professionale 4M (Bollate)',
-        'Gestione da vent’anni di interventi di sostegno per minori e famiglie nei servizi pubblici'
+        'Attività clinica e psicoterapeutica in studio privato presso Studio Professionale 4M (Bollate) e in contesti istituzionali pubblici',
+        'Percorsi di sostegno psicoterapeutico individuale, consultazione psicopedagogica e valutazioni psicodiagnostiche su minori',
+        'Progettazione e conduzione di gruppi di supporto alla genitorialità (fascia 0–18 anni), parent training, gruppi di parola per figli di genitori separati, gruppi di auto-aiuto e programmi di prevenzione istituzionale (PIPPI)'
       ],
       subSpecializations: [
-        'Psicoterapia a orientamento psicodinamico',
-        'Percorsi di cura individuali per adulti, adolescenti e bambini',
-        'Sostegno per minori e famiglie',
-        'Approccio EMDR per il trattamento dei traumi'
+        'Sostegno Psicologico e Psicoterapia psicodinamica (adulti, adolescenti, bambini)',
+        'Tutela dei minori, sostegno genitoriale e consultazione psicopedagogica',
+        'Osservazioni cliniche e valutazioni psicodiagnostiche nell’età evolutiva e nelle competenze genitoriali',
+        'Conduzione di gruppi di sostegno, parent training, gruppi di parola e programmi PIPPI',
+        'Intervento sul trauma con metodo EMDR'
       ],
       academicMilestones: [
-        'Psicologa e Psicoterapeuta a orientamento psicodinamico',
-        'Formazione nell’approccio EMDR per il trattamento dei traumi'
+        'Psicologa Clinica e Psicoterapeuta a orientamento psicodinamico',
+        'Formazione in tecniche di intervento sul trauma con approccio EMDR'
       ]
     },
     consultationDays: 'Riceve su appuntamento',
