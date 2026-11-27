@@ -518,40 +518,59 @@ export const PROFESSIONISTI: Professional[] = [
     category: 'psicologia',
     categoryLabel: 'Psicologia & Psicoterapia',
     email: 'maristellasantaguida@yahoo.it',
-    photoUrl: '/images/mariastellasantaguida.webp',
-    shortDescription: 'Psicologa dell’età evolutiva e psicoterapeuta sistemico-relazionale. Percorsi di terapia individuale, di coppia e familiare per bambini, adulti e sostegno genitoriale.',
-    fullBio: 'La Dr.ssa Maristella Santaguida è psicologa dell’età evolutiva e psicoterapeuta sistemico-relazionale. Si occupa di bambini, adulti, coppie e famiglie, offrendo uno spazio accogliente e senza giudizio per comprendere le proprie emozioni, affrontare difficoltà che possono generare ansia, frustrazione o tristezza e riscoprire le risorse necessarie a ritrovare il proprio equilibrio. La sua esperienza, maturata anche nei servizi pubblici che si occupano di minori e famiglie interessati da provvedimenti giudiziali, le ha insegnato l’importanza di guardare ogni persona nella complessità della sua storia e dei legami attraverso un ascolto empatico e attento. Intende la terapia come un percorso condiviso nel rispetto dei tempi e della storia di ciascuno, intervenendo su difficoltà relazionali, emotive ed evolutive, sostegno genitoriale, disturbi d’ansia, traumi, dipendenza affettiva, separazioni conflittuali e sintomi psicosomatici attraverso percorsi di terapia individuale, di coppia e familiare.',
+    photoUrl: '/images/mariastellaSantaguida2.webp',
+    shortDescription: 'Psicologa dell’età evolutiva e psicoterapeuta sistemico-relazionale con esperienza ventennale. Percorsi di terapia individuale, di coppia e familiare per bambini, adulti, sostegno genitoriale e CTP.',
+    fullBio: 'La Dr.ssa Maristella Santaguida è psicologa dell’età evolutiva e psicoterapeuta sistemico-relazionale con esperienza ventennale nell’ambito della psicologia clinica, della tutela dei minori e del lavoro con le famiglie. Si occupa di bambini, adulti, coppie e famiglie, offrendo uno spazio accogliente e senza giudizio per comprendere le proprie emozioni, affrontare difficoltà che possono generare ansia, frustrazione o tristezza e riscoprire le risorse necessarie a ritrovare il proprio equilibrio. La sua esperienza, maturata anche nei servizi pubblici che si occupano di minori e famiglie interessati da provvedimenti giudiziali, nella valutazione delle capacità genitoriali e come Consulente Tecnico di Parte (CTP), le ha insegnato l’importanza di guardare ogni persona nella complessità della sua storia e dei legami attraverso un ascolto empatico e attento. Intende la terapia come un percorso condiviso nel rispetto dei tempi e della storia di ciascuno, intervenendo su difficoltà relazionali, emotive ed evolutive, sostegno genitoriale, disturbi d’ansia, traumi, dipendenza affettiva, separazioni conflittuali e sintomi psicosomatici attraverso percorsi di terapia individuale, di coppia e familiare.',
     bioParagraphs: [
-      'La Dr.ssa Maristella Santaguida è psicologa dell’età evolutiva e psicoterapeuta sistemico-relazionale. Si occupa di bambini, adulti, coppie e famiglie.',
+      'La Dr.ssa Maristella Santaguida è psicologa dell’età evolutiva e psicoterapeuta sistemico-relazionale con esperienza ventennale nell’ambito della psicologia clinica, della tutela dei minori e del lavoro con le famiglie. Si occupa di bambini, adulti, coppie e famiglie.',
       '«Credo che ognuno di noi, nel corso della vita, possa attraversare momenti in cui tutto sembra più difficile: un cambiamento, una perdita, una separazione, una relazione in crisi o emozioni che faticano a trovare spazio e significato.»',
       'La sua esperienza, maturata anche nei servizi pubblici che si occupano di minori e famiglie interessati da provvedimenti giudiziali, le ha insegnato quanto sia importante guardare ogni persona nella complessità della sua storia e dei legami che la accompagnano attraverso un ascolto attento ed empatico.',
       'Offre uno spazio accogliente e senza giudizio, in cui poter comprendere le proprie emozioni, affrontare difficoltà che possono generare ansia, frustrazione, tristezza, per riscoprire le risorse necessarie a ritrovare il proprio equilibrio.',
       'Intende la terapia come un percorso da costruire insieme, nel rispetto dei tempi e della storia di ciascuno: un luogo in cui fermarsi, dare un nome a ciò che si prova, comprendere le proprie relazioni e scoprire nuove possibilità.',
-      'Si occupa di difficoltà relazionali, emotive ed evolutive, sostegno genitoriale, disturbi d’ansia, traumi, dipendenza affettiva, separazioni conflittuali e sintomi psicosomatici attraverso percorsi di terapia individuale, di coppia e familiare.'
+      'Si occupa di difficoltà relazionali, emotive ed evolutive, sostegno genitoriale, valutazione delle capacità genitoriali, disturbi d’ansia, traumi, dipendenza affettiva, separazioni conflittuali, Consulenza Tecnica di Parte (CTP) e sintomi psicosomatici attraverso percorsi di terapia individuale, di coppia e familiare.'
     ],
     services: [
-      'Percorsi di terapia individuale per bambini e adulti',
-      'Terapia di coppia e supporto nelle relazioni in crisi',
-      'Terapia familiare e percorsi di sostegno genitoriale',
-      'Interventi per disturbi d’ansia, traumi e sintomi psicosomatici',
-      'Supporto per dipendenza affettiva e separazioni conflittuali',
+      'Percorsi di psicoterapia individuale per bambini, adolescenti e adulti',
+      'Psicoterapia di coppia (anche in co-terapia) e supporto nelle relazioni in crisi',
+      'Psicoterapia familiare e percorsi di sostegno alla genitorialità',
+      'Consulenza Tecnica di Parte (CTP) in separazioni, divorzi, conflittualità familiare e affidamento dei figli',
+      'Valutazione delle capacità genitoriali, psicodiagnosi e assessment clinico',
+      'Interventi per disturbi d’ansia, traumi, dipendenza affettiva e sintomi psicosomatici',
       'Trattamento delle difficoltà relazionali, emotive ed evolutive'
     ],
     curriculumVitae: {
+      experienceYears: 'Esperienza ventennale · Iscritta all’Albo dal 2006',
       experiences: [
-        'Attività clinica e psicoterapeutica per bambini, adulti, coppie e famiglie presso Studio Professionale 4M (Bollate)',
-        'Esperienza nei servizi pubblici che si occupano di minori e famiglie interessati da provvedimenti giudiziali'
+        'Dal 2008: Psicoterapeuta in studio privato (Milano, Rho e Studio Professionale 4M di Bollate) – Colloqui psicologici, psicoterapia individuale, familiare e di coppia (anche in collaborazione con co-terapeuta)',
+        'Dal settembre 2026: Psicologa – Servizio Tutela Minori, Servizi alla Persona – Azienda Speciale Consortile del territorio magentino (presa in carico di minorenni in procedimenti di penale minorile e nuclei familiari sottoposti a provvedimenti del Tribunale per i Minorenni e Ordinario, indagini psicosociali, valutazioni delle capacità genitoriali, audizione protetta)',
+        'Da luglio 2025: Psicologa presso Casa sostegno – Villaggio SOS di Saronno (sostegno e recupero della relazione tra minori e famiglia, incontri protetti richiesti dall’Autorità Giudiziaria, équipe multidisciplinare)',
+        'Maggio 2022 – Giugno 2025: Psicologa – Servizio Tutela Minori presso Comuni-Insieme per lo Sviluppo Sociale (Azienda Speciale Consortile del territorio bollatese) – Indagini psicosociali per l’Autorità Giudiziaria, valutazione capacità genitoriali, osservazione relazioni genitori-figli, visite domiciliari, relazioni psicosociali e progetto ministeriale P.I.P.P.I.',
+        'Gennaio 2013 – Aprile 2022: Psicologa – Gruppo Indagini Centrale, Comune di Milano (Cooperativa Spazio Aperto Servizi) – Indagini psicosociali su mandato dell’Autorità Giudiziaria, valutazione capacità genitoriali, progetti di intervento e relazioni psicosociali',
+        '2019 – 2022: Psicoterapeuta presso CTiF – Cura e Terapia per l’Infanzia e la Famiglia (Cooperativa Spazio Aperto Servizi, Milano) – Attività di psicoterapia familiare',
+        'Ottobre 2018 – Dicembre 2021: Psicologa – Équipe Centrale Tutela Minori SER.CO.P (Azienda Speciale dei Comuni del Rhodense) – Indagini psicosociali, psicodiagnosi, osservazione relazioni genitori-figli e valutazioni capacità genitoriali',
+        'Dal 2012: Consulente Tecnico di Parte (CTP) in situazioni di separazione, divorzio, conflittualità familiare e procedimenti relativi all’affidamento dei figli',
+        '2009 – 2018: Psicologa presso Spazio Neutro, Comune di Milano (Cooperativa Spazio Aperto Servizi) – Équipe dei casi del "Protetto" (maltrattamento e abuso) e "Multiproblematici", colloqui individuali, osservazione incontri e relazioni per l’Autorità Giudiziaria',
+        'Settembre 2013 – Luglio 2015: Supervisore delle équipe educative delle comunità mamma-bambino Mammamondo di Cabiate e Casa Ruth di Milano (CeAS, Milano)',
+        '2008 e 2010: Psicologa scolastica – Progetto Incontra (sportello psicologico presso I.P.S. Enrico Falck di Sesto San Giovanni) e Progetto di prevenzione della dispersione scolastica (scuola secondaria di primo grado di Assago) con Associazione Genitori si Diventa',
+        'Tirocini formativi (2004–2010): Consultorio Familiare "Gianna Beretta Molla" di Milano e CPS di Settimo Milanese (tirocinio psicoterapeutico, 2007–2010); Centro per il Trauma nell’Infanzia e nella Famiglia di Milano (2004–2005); Servizio Psichiatrico di Diagnosi e Cura ASL di Catanzaro (somministrazione test Rorschach e MMPI, 2004)'
       ],
       subSpecializations: [
-        'Psicoterapia sistemico-relazionale',
-        'Psicologia dell’età evolutiva',
-        'Terapia individuale, di coppia e familiare',
-        'Sostegno genitoriale e separazioni conflittuali',
-        'Difficoltà relazionali, emotive ed evolutive, disturbi d’ansia, traumi, dipendenza affettiva e sintomi psicosomatici'
+        'Psicologia clinica e psicoterapia individuale, familiare e di coppia (approccio sistemico-relazionale)',
+        'Tutela dei minori, sostegno alla genitorialità e valutazione delle capacità genitoriali',
+        'Indagini psicosociali su mandato dell’Autorità Giudiziaria e osservazione delle relazioni genitori-figli',
+        'Incontri protetti, Spazio Neutro e gestione di situazioni di maltrattamento, abuso e vulnerabilità familiare',
+        'Conflittualità familiare, separazioni, divorzi e Consulenza Tecnica di Parte (CTP)',
+        'Psicodiagnosi, assessment clinico e stesura di relazioni psicologiche, cliniche e psicosociali',
+        'Lavoro multidisciplinare con i servizi territoriali, progettazione di interventi e supervisione di équipe educative'
       ],
       academicMilestones: [
-        'Psicologa dell’Età Evolutiva',
-        'Psicoterapeuta Sistemico-Relazionale'
+        'Iscritta alla Sezione A dell’Ordine degli Psicologi della Lombardia dal 17 febbraio 2006, n. 03/9447',
+        '2006 – 2011: Specializzazione quadriennale in Psicoterapia Familiare – Scuola di Psicoterapia della Famiglia "Mara Selvini Palazzoli", Milano',
+        'Luglio 2005: Abilitazione alla professione di Psicologa – Università degli Studi di Torino',
+        '1999 – 2004: Laurea quinquennale in Psicologia (indirizzo Psicologia dello Sviluppo e dell’Educazione) – Università degli Studi di Pavia (Tesi sperimentale in Psicologia Dinamica: "Trasmissione transgenerazionale della violenza: riflessioni psicoanalitiche", realizzata attraverso due interviste ad A. de Mijolla e G. Mariotti)'
+      ],
+      publicationsAndConferences: [
+        'Pubblicazione: "Trasmissione transgenerazionale della violenza", pubblicato su Pedagogika.it, anno VII, n. 3, maggio-giugno 2004'
       ]
     },
     consultationDays: 'Riceve su appuntamento',
