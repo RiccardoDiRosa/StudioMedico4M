@@ -482,9 +482,10 @@ export const PROFESSIONISTI: Professional[] = [
       'Psicoterapia con metodo EMDR (Terapeuta EMDR)'
     ],
     curriculumVitae: {
-      experienceYears: '20 anni di esperienza nei servizi pubblici',
+      experienceYears: 'Iscritta all’Albo dal 2001 · 20 anni nei servizi pubblici',
       experiences: [
         'Attività clinica e psicoterapeutica per coppie, famiglie, adolescenti, giovani e adulti presso Studio Professionale 4M (Bollate)',
+        'Collabora come psicoterapeuta con il Cospes di Arese (Centro di Orientamento Scolastico, professionale e sociale) e il Centro EMDR di Rho',
         'Esperienza ventennale di lavoro nei servizi pubblici per l’aiuto ai minori e alle famiglie in difficoltà'
       ],
       subSpecializations: [
@@ -494,7 +495,9 @@ export const PROFESSIONISTI: Professional[] = [
         'Terapeuta EMDR'
       ],
       academicMilestones: [
-        'Psicologa e Psicoterapeuta con formazione sistemico-relazionale',
+        'Laurea in Psicologia presso l’Università Cattolica del Sacro Cuore di Milano',
+        'Iscrizione all’Albo degli Psicologi della Regione Lombardia n. 6149/2001',
+        'Specializzazione in Psicoterapia sistemico-relazionale presso la Scuola di Mara Selvini Palazzoli di Milano',
         'Qualifica di Terapeuta EMDR'
       ]
     },
