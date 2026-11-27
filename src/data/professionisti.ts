@@ -188,41 +188,48 @@ export const PROFESSIONISTI: Professional[] = [
     phone: '334 3937737',
     email: 'Osteopata.mirkosacrato@gmail.com',
     mioDottoreUrl: 'https://www.miodottore.it/profilo/mirko-sacrato',
+    googleMapsUrl: 'https://www.google.com/maps/place/OSTEOPATA+D.O+mROI+%7C+Mirko+Sacrato/@45.5403931,9.1048564,17z/data=!3m1!4b1!4m6!3m5!1s0x4786bfbddf81620b:0x96e167dced08c3d7!8m2!3d45.5403931!4d9.1074313!16s%2Fg%2F11xych0kf2?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D',
     photoUrl: '/images/mirkos.webp',
     shortDescription: 'Osteopata D.O. m.ROI (Tessera n° 5711) con formazione SOMA Milano. Trattamento manuale muscolo-scheletrico, viscerale, cranio-sacrale e stomatognatico.',
-    fullBio: 'Mirko Sacrato è Osteopata D.O. m.ROI, membro del Registro degli Osteopati d’Italia (Tessera n° 5711), formatosi presso SOMA Istituto Osteopatia Milano con competenze specialistiche nella valutazione e nel trattamento manuale dei disturbi del sistema muscolo-scheletrico, viscerale, cranio-sacrale e stomatognatico. Il suo approccio si fonda sui principi dell’osteopatia classica e sulle più aggiornate evidenze scientifiche, con l’obiettivo di favorire i processi di autoregolazione e recupero funzionale del corpo, ricercando la causa del sintomo e considerando il corpo come un’unica unità. Attraverso un’analisi clinica approfondita e l’impiego di tecniche manuali specifiche, elabora piani di trattamento individualizzati per adulti e bambini. Nel corso del percorso quinquennale ha svolto tirocini in diversi ospedali milanesi e corsi di leukotaping e taping anaelastico sportivo, realizzando la tesi clinica "Efficacia del trattamento manipolativo osteopatico in pazienti con fibromialgia, studio randomizzato cross-over" presso gli ambulatori SOMA in collaborazione con ALOMAR.',
+    fullBio: 'Mirko Sacrato è Osteopata D.O. m.ROI, membro del Registro degli Osteopati d’Italia (Tessera n° 5711), formatosi presso SOMA Istituto Osteopatia Milano con competenze specialistiche nella valutazione e nel trattamento manuale dei disturbi del sistema muscolo-scheletrico, viscerale, cranio-sacrale e stomatognatico. Il suo approccio si fonda sui principi dell’osteopatia classica e sulle più aggiornate evidenze scientifiche, con l’obiettivo di favorire i processi di autoregolazione e recupero funzionale del corpo, ricercando la causa del sintomo e considerando il corpo come un’unica unità. Attraverso un’analisi clinica approfondita e l’impiego di tecniche manuali specifiche, elabora piani di trattamento individualizzati per adulti e bambini.',
     bioParagraphs: [
       'Mirko Sacrato è Osteopata D.O. m.ROI, membro del Registro degli Osteopati d’Italia (Tessera n° 5711), con formazione conseguita presso SOMA Istituto Osteopatia Milano.',
       'Possiede competenze specialistiche nella valutazione e nel trattamento manuale dei disturbi del sistema muscolo-scheletrico, viscerale, cranio-sacrale e stomatognatico.',
       'Il suo approccio si fonda sui principi dell’osteopatia classica e sulle più aggiornate evidenze scientifiche, con l’obiettivo di favorire i processi di autoregolazione e recupero funzionale del corpo, ricercando la causa primaria del sintomo e considerando l’organismo nella sua totalità.',
-      'Attraverso un’analisi clinica approfondita e tecniche manuali specifiche, elabora percorsi di trattamento individualizzati calibrati sulle esigenze di adulti e bambini.',
-      'Durante i 5 anni di studio ha frequentato corsi avanzati di leukotaping, taping anaelastico sportivo e tirocini in diversi ospedali di Milano. Ha svolto la tesi di ricerca dal titolo "Efficacia del trattamento manipolativo osteopatico in pazienti con fibromialgia, studio randomizzato cross-over" presso gli ambulatori SOMA in collaborazione con l’Associazione Lombarda dei Malati Reumatici (ALOMAR).'
+      'Attraverso un’analisi clinica approfondita e tecniche manuali specifiche, elabora percorsi di trattamento individualizzati calibrati sulle esigenze di adulti e bambini.'
     ],
     services: [
       'Valutazione e trattamento di disfunzioni articolari e muscolari',
       'Trattamento di lombalgie, cervicalgie, dorsalgie e colpi di frusta',
       'Correzione di problematiche posturali e sindromi da overuse',
       'Disturbi funzionali viscerali e cefalee muscolo-tensive',
-      'Problematiche del sistema stomatognatico (disturbi ATM, bruxismo, tensioni oro-facciali)',
+      'Problematiche del sistema stomatognatico e patologie cranio-mandibolari (disturbi ATM, bruxismo, tensioni oro-facciali)',
       'Supporto osteopatico in gravidanza e nel post-partum',
       'Prevenzione e ottimizzazione della performance nello sportivo (leukotaping e taping anaelastico sportivo)'
     ],
     curriculumVitae: {
+      experienceYears: 'Attività clinica dal 2019',
       experiences: [
-        'Attività clinica privata come Osteopata D.O. per adulti e bambini presso Studio 4M (Bollate)',
-        'Tirocini clinici formativi presso diversi ospedali di Milano durante il percorso quinquennale SOMA',
-        'Tesi sperimentale e studio clinico randomizzato cross-over: "Efficacia del trattamento manipolativo osteopatico in pazienti con fibromialgia" con ALOMAR'
+        'Osteopata D.O. presso Studio Professionale 4M – Bollate',
+        '2019 – Attuale: Osteopata D.O. presso Studio Castelli-Sacrato – Bollate',
+        '2021 – Attuale: Osteopata D.O. presso FIT ACTIVE CISLAGO – Cislago',
+        '2020 – 2024: Osteopata D.O. prima squadra (categoria promozione) G.S.D. AFFORESE CALCIO – Milano',
+        '2014 – 2019: 1000 ore di tirocinio clinico pratico/osservazionale presso studi privati di docenti SOMA Istituto Osteopatia Milano e Clinica Comi – Milano'
       ],
       subSpecializations: [
         'Osteopatia muscolo-scheletrica, viscerale e cranio-sacrale',
-        'Sistema stomatognatico (ATM, bruxismo e tensioni oro-facciali)',
+        'Gestione delle patologie cranio-mandibolari e sistema stomatognatico (ATM, bruxismo e tensioni oro-facciali)',
+        'Osteopatia nello sport: tennis, padel e calcio (analisi del gesto atletico, prevenzione e trattamento infortuni)',
         'Supporto osteopatico in gravidanza e post-partum',
-        'Osteopatia sportiva, leukotaping e taping anaelastico'
+        'Leukotaping Method e Taping anaelastico sportivo'
       ],
       academicMilestones: [
-        'Diploma in Osteopatia D.O. – SOMA Istituto Osteopatia Milano (corso di 5 anni)',
-        'Iscrizione al Registro degli Osteopati d’Italia (m.ROI Tessera n° 5711)',
-        'Corso di specializzazione in Leukotaping e Taping anaelastico sportivo'
+        '2024: Tennis e padel: corso di formazione per osteopati – TEAM VAZZOLA, Lissone (Analisi del modello di prestazione nel tennis e nel padel, analisi video gesti atletici, prevenzione e trattamento dei principali infortuni)',
+        '2024: Gestione delle patologie cranio-mandibolari – 3S FORMAZIONI OSTEOPATIA, Verona (Dott. Juan José Boscà)',
+        '2021: Corso Taping anaelastico sportivo – SOMA Istituto Osteopatia Milano, Milano',
+        '2014 – 2019: Diploma di Osteopata D.O. – SOMA Istituto Osteopatia Milano, Milano (Tesi: "Efficacia del trattamento manipolativo osteopatico in pazienti con FIBROMIALGIA – studio randomizzato controllato cross-over" in collaborazione con ALOMAR)',
+        '2018: Corso Leukotaping Method – SOMA Istituto Osteopatia Milano, Milano',
+        'Iscrizione al Registro degli Osteopati d’Italia (m.ROI Tessera n° 5711)'
       ]
     },
     consultationDays: 'Riceve su appuntamento',

@@ -221,8 +221,8 @@ export const ProfessionistaDetailPage: React.FC<ProfessionistaDetailPageProps> =
                 </div>
               </div>
 
-              {/* Header Right Actions (Top Doctors / MioDottore / Website Buttons) */}
-              {(professional.topDoctorsUrl || professional.mioDottoreUrl || professional.websiteUrl) && (
+              {/* Header Right Actions (Top Doctors / MioDottore / Website / Google Maps Buttons) */}
+              {(professional.topDoctorsUrl || professional.mioDottoreUrl || professional.websiteUrl || professional.googleMapsUrl) && (
                 <div className="shrink-0 w-full sm:w-auto flex flex-col gap-2.5 pt-2 lg:pt-0">
                   {professional.topDoctorsUrl && (
                     <a
@@ -248,6 +248,18 @@ export const ProfessionistaDetailPage: React.FC<ProfessionistaDetailPageProps> =
                       <ExternalLink className="w-3.5 h-3.5 text-sky-200 ml-1" />
                     </a>
                   )}
+                  {professional.googleMapsUrl && (
+                    <a
+                      href={professional.googleMapsUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-white hover:bg-[#f4f9fd] text-[#01579b] border-2 border-[#b3e5fc] hover:border-[#039be5] text-xs font-bold tracking-wide transition-all focus-ring"
+                    >
+                      <MapPin className="w-4 h-4 text-[#0277bd]" />
+                      <span>Scheda Google Maps</span>
+                      <ExternalLink className="w-3.5 h-3.5 text-[#039be5] ml-0.5" />
+                    </a>
+                  )}
                   {professional.websiteUrl && (
                     <a
                       href={professional.websiteUrl}
@@ -260,7 +272,7 @@ export const ProfessionistaDetailPage: React.FC<ProfessionistaDetailPageProps> =
                       <ExternalLink className="w-3.5 h-3.5 text-[#039be5] ml-0.5" />
                     </a>
                   )}
-                  {(professional.topDoctorsUrl || professional.mioDottoreUrl) && (
+                  {(professional.topDoctorsUrl || professional.mioDottoreUrl || professional.googleMapsUrl) && (
                     <span className="text-[11px] text-center text-slate-500">
                       Profilo certificato e recensioni verificate
                     </span>
@@ -686,8 +698,8 @@ export const ProfessionistaDetailPage: React.FC<ProfessionistaDetailPageProps> =
                 </div>
               )}
 
-              {/* MioDottore & Website Dedicated Card */}
-              {(professional.mioDottoreUrl || professional.websiteUrl) && (
+              {/* MioDottore, Website & Google Maps Dedicated Card */}
+              {(professional.mioDottoreUrl || professional.websiteUrl || professional.googleMapsUrl) && (
                 <div className="bg-gradient-to-br from-[#01579b] via-[#0277bd] to-[#01579b] text-white rounded-3xl p-6 sm:p-7 shadow-lg shadow-[#0277bd]/20 space-y-4 relative overflow-hidden">
                   <div className="absolute top-0 right-0 -mr-10 -mt-10 w-40 h-40 rounded-full bg-white/10 blur-xl pointer-events-none" />
 
@@ -700,17 +712,25 @@ export const ProfessionistaDetailPage: React.FC<ProfessionistaDetailPageProps> =
                   <h3 className="text-lg font-bold font-sans">
                     {professional.mioDottoreUrl && professional.websiteUrl
                       ? 'Prenota su MioDottore o visita il sito'
-                      : professional.mioDottoreUrl
-                        ? 'Profilo verificato su MioDottore'
-                        : 'Sito web ufficiale'}
+                      : professional.mioDottoreUrl && professional.googleMapsUrl
+                        ? 'MioDottore & Scheda Google Maps'
+                        : professional.mioDottoreUrl
+                          ? 'Profilo verificato su MioDottore'
+                          : professional.googleMapsUrl
+                            ? 'Scheda professionale Google Maps'
+                            : 'Sito web ufficiale'}
                   </h3>
 
                   <p className="text-xs text-sky-100 leading-relaxed">
                     {professional.mioDottoreUrl && professional.websiteUrl
                       ? `Consulta il profilo verificato di ${professional.title} ${fullName} su MioDottore per le recensioni dei pazienti e l'agenda online, oppure approfondisci sul sito web personale.`
-                      : professional.mioDottoreUrl
-                        ? `Consulta il profilo verificato di ${professional.title} ${fullName} su MioDottore per consultare le recensioni dei pazienti e le informazioni professionali.`
-                        : `Visita il sito web ufficiale di ${professional.title} ${fullName} per approfondire le consulenze, le terapie naturali e gli ambiti di trattamento.`}
+                      : professional.mioDottoreUrl && professional.googleMapsUrl
+                        ? `Consulta il profilo verificato di ${professional.title} ${fullName} su MioDottore e la scheda ufficiale su Google Maps per recensioni e informazioni.`
+                        : professional.mioDottoreUrl
+                          ? `Consulta il profilo verificato di ${professional.title} ${fullName} su MioDottore per consultare le recensioni dei pazienti e le informazioni professionali.`
+                          : professional.googleMapsUrl
+                            ? `Consulta la scheda ufficiale di ${professional.title} ${fullName} su Google Maps per recensioni e indicazioni.`
+                            : `Visita il sito web ufficiale di ${professional.title} ${fullName} per approfondire le consulenze, le terapie naturali e gli ambiti di trattamento.`}
                   </p>
 
                   <div className="space-y-2.5">
@@ -724,6 +744,19 @@ export const ProfessionistaDetailPage: React.FC<ProfessionistaDetailPageProps> =
                         <ShieldCheck className="w-4 h-4 text-[#0277bd]" />
                         <span>Apri profilo MioDottore</span>
                         <ExternalLink className="w-3.5 h-3.5 text-[#0277bd] group-hover:translate-x-0.5 transition-transform" />
+                      </a>
+                    )}
+
+                    {professional.googleMapsUrl && (
+                      <a
+                        href={professional.googleMapsUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 text-xs font-bold text-white bg-white/15 hover:bg-white/25 border border-white/30 rounded-xl transition-all group"
+                      >
+                        <MapPin className="w-4 h-4 text-sky-200" />
+                        <span>Apri scheda Google Maps</span>
+                        <ExternalLink className="w-3.5 h-3.5 text-sky-200 group-hover:translate-x-0.5 transition-transform" />
                       </a>
                     )}
 

@@ -52,6 +52,7 @@ export interface Professional {
   topDoctorsUrl?: string;
   mioDottoreUrl?: string;
   websiteUrl?: string;
+  googleMapsUrl?: string;
   curriculumVitae?: ProfessionalCV;
 }
 
