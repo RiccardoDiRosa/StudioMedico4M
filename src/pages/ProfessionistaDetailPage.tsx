@@ -88,30 +88,77 @@ export const ProfessionistaDetailPage: React.FC<ProfessionistaDetailPageProps> =
   const pageTitle = `${professional.title} ${fullName}, ${professional.role} a Bollate | Studio Professionale 4M`;
   const pageDescription = `Profilo di ${professional.title} ${fullName}, ${professional.role} presso lo Studio Professionale 4M a Bollate (MI). Ambiti di attività, prestazioni e informazioni per appuntamenti.`;
 
+  const isMedicalDoctor = professional.id === 'prof-01-ortopedia' || professional.id === 'prof-02-agopuntura';
+  const profileUrl = `${STUDIO_CONFIG.canonicalBaseUrl}/professionisti/${professional.slug}`;
+  const externalLinks = [
+    professional.topDoctorsUrl,
+    professional.mioDottoreUrl,
+    professional.websiteUrl,
+    professional.googleMapsUrl
+  ].filter(Boolean) as string[];
+
   const personSchema = {
     '@context': 'https://schema.org',
-    '@type': 'Person',
-    'name': `${professional.title} ${fullName}`,
-    'jobTitle': professional.role,
-    'worksFor': {
-      '@type': 'ProfessionalService',
-      'name': 'Studio Professionale 4M',
-      'address': {
-        '@type': 'PostalAddress',
-        'streetAddress': `${STUDIO_CONFIG.street} ${STUDIO_CONFIG.civic}`,
-        'addressLocality': STUDIO_CONFIG.city,
-        'postalCode': STUDIO_CONFIG.postalCode,
-        'addressCountry': 'IT'
+    '@graph': [
+      {
+        '@type': 'BreadcrumbList',
+        'itemListElement': [
+          {
+            '@type': 'ListItem',
+            'position': 1,
+            'name': 'Home',
+            'item': `${STUDIO_CONFIG.canonicalBaseUrl}/`
+          },
+          {
+            '@type': 'ListItem',
+            'position': 2,
+            'name': 'Professionisti',
+            'item': `${STUDIO_CONFIG.canonicalBaseUrl}/professionisti`
+          },
+          {
+            '@type': 'ListItem',
+            'position': 3,
+            'name': `${professional.title} ${fullName}`,
+            'item': profileUrl
+          }
+        ]
+      },
+      {
+        '@type': isMedicalDoctor ? ['Person', 'Physician'] : 'Person',
+        '@id': `${profileUrl}#person`,
+        'name': `${professional.title} ${fullName}`,
+        'givenName': professional.firstName,
+        'familyName': professional.lastName,
+        'jobTitle': professional.role,
+        'url': profileUrl,
+        'description': professional.shortDescription,
+        ...(professional.photoUrl && {
+          'image': `${STUDIO_CONFIG.canonicalBaseUrl}${professional.photoUrl}`
+        }),
+        ...(professional.phone && {
+          'telephone': `+39 ${professional.phone}`
+        }),
+        ...(professional.email && {
+          'email': professional.email
+        }),
+        'knowsAbout': professional.services,
+        'workLocation': {
+          '@type': 'Place',
+          'name': 'Studio Professionale 4M',
+          'address': {
+            '@type': 'PostalAddress',
+            'streetAddress': `${STUDIO_CONFIG.street} ${STUDIO_CONFIG.civic}`,
+            'addressLocality': STUDIO_CONFIG.city,
+            'addressRegion': STUDIO_CONFIG.province,
+            'postalCode': STUDIO_CONFIG.postalCode,
+            'addressCountry': 'IT'
+          }
+        },
+        ...(externalLinks.length > 0 && {
+          'sameAs': externalLinks
+        })
       }
-    },
-    'description': professional.shortDescription,
-    ...((professional.topDoctorsUrl || professional.mioDottoreUrl || professional.websiteUrl) && {
-      'sameAs': [
-        professional.topDoctorsUrl,
-        professional.mioDottoreUrl,
-        professional.websiteUrl
-      ].filter(Boolean)
-    })
+    ]
   };
 
   return (
@@ -122,6 +169,9 @@ export const ProfessionistaDetailPage: React.FC<ProfessionistaDetailPageProps> =
         canonicalPath={`/professionisti/${professional.slug}`}
         noindex={!professional.isPublished}
         schemaJson={personSchema}
+        imageUrl={professional.photoUrl || '/images/studio/studiohome.webp'}
+        imageAlt={`${professional.title} ${fullName} - ${professional.role} - Studio Professionale 4M a Bollate`}
+        ogType="profile"
       />
 
       <div className="bg-[#f4f9fd] min-h-screen pb-20">

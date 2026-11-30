@@ -7,6 +7,9 @@ export interface SEOProps {
   canonicalPath: string;
   noindex?: boolean;
   schemaJson?: object;
+  imageUrl?: string;
+  imageAlt?: string;
+  ogType?: 'website' | 'profile';
 }
 
 export const SEOHead: React.FC<SEOProps> = ({
@@ -14,7 +17,10 @@ export const SEOHead: React.FC<SEOProps> = ({
   description,
   canonicalPath,
   noindex = false,
-  schemaJson
+  schemaJson,
+  imageUrl = '/images/studio/studiohome.webp',
+  imageAlt = 'Studio Professionale 4M a Bollate (MI) – Salute, riabilitazione e benessere',
+  ogType = 'website'
 }) => {
   useEffect(() => {
     // 1. Update Title
@@ -33,20 +39,29 @@ export const SEOHead: React.FC<SEOProps> = ({
 
     // 2. Standard Meta Description & Robots
     setMetaTag('meta[name="description"]', 'name', 'description', description);
-    setMetaTag('meta[name="robots"]', 'name', 'robots', noindex ? 'noindex, nofollow' : 'index, follow');
+    setMetaTag('meta[name="robots"]', 'name', 'robots', noindex ? 'noindex, nofollow' : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1');
 
     // 3. OpenGraph Tags
     const fullCanonicalUrl = `${STUDIO_CONFIG.canonicalBaseUrl}${canonicalPath === '/' ? '' : canonicalPath}`;
+    const fullImageUrl = imageUrl.startsWith('http')
+      ? imageUrl
+      : `${STUDIO_CONFIG.canonicalBaseUrl}${imageUrl.startsWith('/') ? imageUrl : `/${imageUrl}`}`;
+
     setMetaTag('meta[property="og:title"]', 'property', 'og:title', title);
     setMetaTag('meta[property="og:description"]', 'property', 'og:description', description);
     setMetaTag('meta[property="og:url"]', 'property', 'og:url', fullCanonicalUrl);
-    setMetaTag('meta[property="og:site_name"]', 'property', 'og:site_name', STUDIO_CONFIG.name);
-    setMetaTag('meta[property="og:type"]', 'property', 'og:type', 'website');
+    setMetaTag('meta[property="og:site_name"]', 'property', 'og:site_name', 'Studio Professionale 4M');
+    setMetaTag('meta[property="og:type"]', 'property', 'og:type', ogType);
+    setMetaTag('meta[property="og:locale"]', 'property', 'og:locale', 'it_IT');
+    setMetaTag('meta[property="og:image"]', 'property', 'og:image', fullImageUrl);
+    setMetaTag('meta[property="og:image:alt"]', 'property', 'og:image:alt', imageAlt);
 
     // 4. Twitter Cards
     setMetaTag('meta[name="twitter:card"]', 'name', 'twitter:card', 'summary_large_image');
     setMetaTag('meta[name="twitter:title"]', 'name', 'twitter:title', title);
     setMetaTag('meta[name="twitter:description"]', 'name', 'twitter:description', description);
+    setMetaTag('meta[name="twitter:image"]', 'name', 'twitter:image', fullImageUrl);
+    setMetaTag('meta[name="twitter:image:alt"]', 'name', 'twitter:image:alt', imageAlt);
 
     // 5. Canonical Link
     let canonicalLink = document.querySelector('link[rel="canonical"]');
@@ -70,7 +85,7 @@ export const SEOHead: React.FC<SEOProps> = ({
     } else if (scriptElement) {
       scriptElement.remove();
     }
-  }, [title, description, canonicalPath, noindex, schemaJson]);
+  }, [title, description, canonicalPath, noindex, schemaJson, imageUrl, imageAlt, ogType]);
 
   return null;
 };

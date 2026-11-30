@@ -27,10 +27,40 @@ export const ProfessionistiListPage: React.FC<ProfessionistiListPageProps> = ({
 
   const listSchema = {
     '@context': 'https://schema.org',
-    '@type': 'CollectionPage',
-    'name': 'I Professionisti dello Studio Professionale 4M a Bollate',
-    'description': 'Elenco completo dei liberi professionisti sanitari e del benessere che operano presso lo Studio Professionale 4M a Bollate.',
-    'url': `${STUDIO_CONFIG.canonicalBaseUrl}/professionisti`
+    '@graph': [
+      {
+        '@type': 'BreadcrumbList',
+        'itemListElement': [
+          {
+            '@type': 'ListItem',
+            'position': 1,
+            'name': 'Home',
+            'item': `${STUDIO_CONFIG.canonicalBaseUrl}/`
+          },
+          {
+            '@type': 'ListItem',
+            'position': 2,
+            'name': 'Professionisti',
+            'item': `${STUDIO_CONFIG.canonicalBaseUrl}/professionisti`
+          }
+        ]
+      },
+      {
+        '@type': 'CollectionPage',
+        'name': 'I Professionisti dello Studio Professionale 4M a Bollate',
+        'description': 'Elenco completo dei 12 liberi professionisti sanitari e del benessere che operano presso lo Studio Professionale 4M a Bollate (MI).',
+        'url': `${STUDIO_CONFIG.canonicalBaseUrl}/professionisti`,
+        'mainEntity': {
+          '@type': 'ItemList',
+          'itemListElement': PROFESSIONISTI.map((prof, idx) => ({
+            '@type': 'ListItem',
+            'position': idx + 1,
+            'url': `${STUDIO_CONFIG.canonicalBaseUrl}/professionisti/${prof.slug}`,
+            'name': `${prof.title} ${prof.firstName} ${prof.lastName} – ${prof.role}`
+          }))
+        }
+      }
+    ]
   };
 
   return (

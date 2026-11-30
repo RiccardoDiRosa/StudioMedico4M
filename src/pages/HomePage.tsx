@@ -47,46 +47,82 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProfessi
     }
   };
 
-  // Structured Data Schema for Local Medical Practice
+  // Structured Data Schema (@graph: WebSite + ProfessionalService / MedicalBusiness)
   const homeSchema = {
     '@context': 'https://schema.org',
-    '@type': 'ProfessionalService',
-    'name': 'Studio Professionale 4M',
-    'description': 'Studio Professionale 4M a Bollate (MI). Studio di liberi professionisti per la salute e il benessere dove trovi specialisti indipendenti.',
-    'url': STUDIO_CONFIG.canonicalBaseUrl,
-    'slogan': STUDIO_CONFIG.payoff,
-    'address': {
-      '@type': 'PostalAddress',
-      'streetAddress': `${STUDIO_CONFIG.street} ${STUDIO_CONFIG.civic}`,
-      'addressLocality': STUDIO_CONFIG.city,
-      'addressRegion': STUDIO_CONFIG.province,
-      'postalCode': STUDIO_CONFIG.postalCode,
-      'addressCountry': 'IT'
-    },
-    'areaServed': {
-      '@type': 'AdministrativeArea',
-      'name': 'Bollate e provincia di Milano'
-    },
-    'hasOfferCatalog': {
-      '@type': 'OfferCatalog',
-      'name': 'Servizi Studio Professionale 4M',
-      'itemListElement': STUDIO_SERVICES.map((s, index) => ({
-        '@type': 'Offer',
-        'itemOffered': {
-          '@type': 'Service',
-          'name': s.title,
-          'description': s.shortDescription
+    '@graph': [
+      {
+        '@type': 'WebSite',
+        '@id': `${STUDIO_CONFIG.canonicalBaseUrl}/#website`,
+        'url': `${STUDIO_CONFIG.canonicalBaseUrl}/`,
+        'name': 'Studio Professionale 4M',
+        'description': 'Studio Professionale 4M a Bollate (MI): studio di liberi professionisti per la salute, la riabilitazione e il benessere psicofisico.',
+        'inLanguage': 'it-IT',
+        'publisher': {
+          '@id': `${STUDIO_CONFIG.canonicalBaseUrl}/#organization`
+        }
+      },
+      {
+        '@type': ['ProfessionalService', 'MedicalBusiness'],
+        '@id': `${STUDIO_CONFIG.canonicalBaseUrl}/#organization`,
+        'name': 'Studio Professionale 4M',
+        'alternateName': 'Studio 4M Bollate',
+        'description': 'Presso lo Studio Professionale 4M a Bollate operano liberi professionisti indipendenti specializzati in Ortopedia, Agopuntura, Fisioterapia, Osteopatia, Naturopatia e Riflessologia, Nutrizione, Psicologia e Psicoterapia, Plantari su misura.',
+        'url': `${STUDIO_CONFIG.canonicalBaseUrl}/`,
+        'slogan': STUDIO_CONFIG.payoff,
+        'image': `${STUDIO_CONFIG.canonicalBaseUrl}/images/studio/studiohome.webp`,
+        'logo': `${STUDIO_CONFIG.canonicalBaseUrl}/images/logo/studio-medico-4m-emblem.png`,
+        'hasMap': STUDIO_CONFIG.googleMapsUrl,
+        'address': {
+          '@type': 'PostalAddress',
+          'streetAddress': `${STUDIO_CONFIG.street} ${STUDIO_CONFIG.civic}`,
+          'addressLocality': STUDIO_CONFIG.city,
+          'addressRegion': STUDIO_CONFIG.province,
+          'postalCode': STUDIO_CONFIG.postalCode,
+          'addressCountry': 'IT'
         },
-        'position': index + 1
-      }))
-    }
+        'geo': {
+          '@type': 'GeoCoordinates',
+          'latitude': 45.5403931,
+          'longitude': 9.1074313
+        },
+        'areaServed': [
+          { '@type': 'City', 'name': 'Bollate' },
+          { '@type': 'City', 'name': 'Milano' },
+          { '@type': 'City', 'name': 'Rho' },
+          { '@type': 'City', 'name': 'Novate Milanese' },
+          { '@type': 'City', 'name': 'Baranzate' },
+          { '@type': 'City', 'name': 'Senago' },
+          { '@type': 'City', 'name': 'Cormano' }
+        ],
+        'member': PROFESSIONISTI.map((p) => ({
+          '@type': 'Person',
+          'name': `${p.title} ${p.firstName} ${p.lastName}`,
+          'jobTitle': p.role,
+          'url': `${STUDIO_CONFIG.canonicalBaseUrl}/professionisti/${p.slug}`
+        })),
+        'hasOfferCatalog': {
+          '@type': 'OfferCatalog',
+          'name': 'Aree Specialistiche e Servizi Studio Professionale 4M',
+          'itemListElement': STUDIO_SERVICES.map((s, index) => ({
+            '@type': 'Offer',
+            'itemOffered': {
+              '@type': 'Service',
+              'name': s.title,
+              'description': s.shortDescription
+            },
+            'position': index + 1
+          }))
+        }
+      }
+    ]
   };
 
   return (
     <>
       <SEOHead
         title="Studio Professionale 4M a Bollate | Professionisti e servizi per la salute"
-        description="Studio Professionale 4M a Bollate (MI): studio di liberi professionisti per la salute e il benessere. Ortopedia, Fisioterapia, Osteopatia, Nutrizione, Psicologia."
+        description="Studio Professionale 4M a Bollate (MI) in Via Madonnina 17: studio di liberi professionisti per la salute e il benessere. Ortopedia, Agopuntura, Fisioterapia, Osteopatia, Naturopatia, Nutrizione, Psicologia e Plantari."
         canonicalPath="/"
         schemaJson={homeSchema}
       />
@@ -131,12 +167,12 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProfessi
               <span className="inline-block text-[10px] font-bold uppercase tracking-[0.2em] text-[#0277bd] mb-0.5">
                 Studio Professionale · Salute e Benessere
               </span>
-              <h1 className="text-3xl sm:text-4xl font-normal text-[#01579b] tracking-tight leading-[1.08] font-heading">
+              <div className="text-3xl sm:text-4xl font-normal text-[#01579b] tracking-tight leading-[1.08] font-heading">
                 Studio{' '}
                 <span className="font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#01579b] via-[#0277bd] to-[#039be5] font-brand tracking-wide inline-flex items-baseline lining-nums">
                   <span>4</span><span>M</span>
                 </span>
-              </h1>
+              </div>
               <p className="text-base sm:text-lg text-[#0277bd] font-serif italic mt-0.5 font-medium">
                 “Dove mente e corpo ritrovano equilibrio”
               </p>
