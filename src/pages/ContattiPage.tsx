@@ -48,10 +48,44 @@ export const ContattiPage: React.FC<ContattiPageProps> = ({ onNavigate }) => {
 
   const contattiSchema = {
     '@context': 'https://schema.org',
-    '@type': 'ContactPage',
-    'name': 'Contatti e indicazioni | Studio Professionale 4M Bollate',
-    'description': 'Recapiti diretti dei professionisti dello Studio Professionale 4M a Bollate (MI) e indicazioni stradali per raggiungere la sede in Via Madonnina 17.',
-    'url': `${STUDIO_CONFIG.canonicalBaseUrl}/contatti`
+    '@graph': [
+      {
+        '@type': 'BreadcrumbList',
+        'itemListElement': [
+          {
+            '@type': 'ListItem',
+            'position': 1,
+            'name': 'Home',
+            'item': `${STUDIO_CONFIG.canonicalBaseUrl}/`
+          },
+          {
+            '@type': 'ListItem',
+            'position': 2,
+            'name': 'Contatti e Sede',
+            'item': `${STUDIO_CONFIG.canonicalBaseUrl}/contatti`
+          }
+        ]
+      },
+      {
+        '@type': 'ContactPage',
+        'name': 'Contatti e indicazioni | Studio Professionale 4M Bollate',
+        'description': 'Recapiti diretti dei professionisti dello Studio Professionale 4M a Bollate (MI) e indicazioni stradali per raggiungere la sede in Via Madonnina 17.',
+        'url': `${STUDIO_CONFIG.canonicalBaseUrl}/contatti`,
+        'mainEntity': {
+          '@type': 'Place',
+          'name': 'Studio Professionale 4M',
+          'hasMap': STUDIO_CONFIG.googleMapsUrl,
+          'address': {
+            '@type': 'PostalAddress',
+            'streetAddress': `${STUDIO_CONFIG.street} ${STUDIO_CONFIG.civic}`,
+            'addressLocality': STUDIO_CONFIG.city,
+            'addressRegion': STUDIO_CONFIG.province,
+            'postalCode': STUDIO_CONFIG.postalCode,
+            'addressCountry': 'IT'
+          }
+        }
+      }
+    ]
   };
 
   return (

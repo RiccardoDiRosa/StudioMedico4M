@@ -86,13 +86,13 @@ export const PROFESSIONISTI: Professional[] = [
     phone: '335 1270226',
     photoUrl: '/images/enricolovati.webp',
     shortDescription: 'Medico Chirurgo laureato presso l’Università degli Studi di Milano nel 1982, già medico di medicina generale SSN fino al 2024. Diplomato in Agopuntura presso la scuola SOWEN di Milano.',
-    fullBio: 'Il Dott. Enrico Lovati è Medico Chirurgo laureato in Medicina e Chirurgia presso l’Università degli Studi di Milano il 12 marzo 1982. Dal 1982 al 2020 ha esercitato la specialità di odontoiatria presso il proprio studio e, dal 1987 al 2024, ha svolto la professione di Medico di Medicina Generale convenzionato con il Servizio Sanitario Nazionale (SSN). Dal 2022 ad oggi ha affiancato la specialità di Agopuntura, avendo conseguito il diploma presso la scuola SOWEN di Milano. Presso lo Studio Professionale 4M a Bollate applica le pratiche antiche e olistiche dell’agopuntura cinese: lo scopo dell’agopuntura è ristabilire lo stato di salute e di benessere del paziente mediante l’inserimento di sottili aghi in specifici punti del corpo lungo l’asse dei meridiani. Per la medicina cinese lo stato di malattia è causato da una cattiva circolazione dell’energia e del sangue, con conseguente accumulo o carenza energetica tra le parti del corpo; l’agopuntura ripristina l’equilibrio energetico dell’individuo e stimola o potenzia le difese dell’organismo, migliorando la sintomatologia avvertita dal paziente. Trova applicazione in numerose condizioni acute e croniche — dai bambini agli adulti — tra cui patologie muscolo-tendinee, lesioni, mal di schiena, dolore cronico, emicrania, patologie psichiche come ansia, stress, depressione, insonnia e dipendenze, oltre a patologie organiche quali problemi digestivi, allergie, sindrome premestruale, sintomi della menopausa e infertilità.',
+    fullBio: 'Il Dott. Enrico Lovati è Medico Chirurgo laureato in Medicina e Chirurgia presso l’Università degli Studi di Milano il 12 marzo 1982. Dal 1982 al 2020 ha esercitato la specialità di odontoiatria presso il proprio studio e, dal 1987 al 2024, ha svolto la professione di Medico di Medicina Generale convenzionato con il Servizio Sanitario Nazionale (SSN). Dal 2022 ad oggi ha affiancato la specialità di Agopuntura, avendo conseguito il diploma presso la scuola SOWEN di Milano. Presso lo Studio Professionale 4M a Bollate applica le pratiche antiche e olistiche dell’agopuntura cinese: lo scopo dell’agopuntura è ristabilire lo stato di salute e di benessere del paziente mediante l’inserimento di sottili aghi in specifici punti del corpo lungo l’asse dei meridiani. Per la medicina cinese lo stato di malattia è causato da una cattiva circolazione dell’energia e del sangue, con conseguente accumulo o carenza energetica tra le parti del corpo; l’agopuntura ripristina l’equilibrio energetico dell’individuo e stimola o potenzia le difese dell’organismo, migliorando la sintomatologia avvertita dal paziente. Trova applicazione in numerose condizioni acute e croniche con programmi di cura personalizzati, tra cui patologie muscolo-tendinee, lesioni, mal di schiena, dolore cronico, emicrania, patologie psichiche come ansia, stress, depressione, insonnia e dipendenze, oltre a patologie organiche quali problemi digestivi, allergie, sindrome premestruale, sintomi della menopausa e infertilità.',
     bioParagraphs: [
       'Il Dott. Enrico Lovati ha conseguito la Laurea in Medicina e Chirurgia presso l’Università degli Studi di Milano il 12 marzo 1982. Dal 1982 al 2020 ha esercitato la specialità di odontoiatria presso il proprio studio e, dal 1987 al 2024, ha svolto anche la professione di Medico di Medicina Generale convenzionato con il Servizio Sanitario Nazionale (SSN).',
       'Dal 2022 ad oggi ha affiancato alla propria attività clinica la specialità di Agopuntura, avendo conseguito il diploma presso la scuola SOWEN di Milano.',
       'Lo scopo dell’agopuntura è ristabilire lo stato di salute e di benessere del paziente mediante l’inserimento di alcuni sottili aghi in specifici punti del corpo. Per la medicina cinese, infatti, lo stato di malattia viene causato da una cattiva circolazione dell’energia e del sangue, con conseguente accumulo o carenza di energia tra le diverse parti del corpo e uno squilibrio energetico complessivo.',
       'Inoculando sottili aghi nei punti lungo l’asse dei meridiani, l’agopuntura è in grado di ripristinare l’equilibrio energetico dell’individuo, stimolando e potenziando le difese dell’organismo per prepararlo e difenderlo dall’aggressione delle malattie, migliorando così la sintomatologia avvertita dal paziente e garantendo lo stato di benessere.',
-      'Utilizzata negli ultimi cinquemila anni attraverso le pratiche antiche e olistiche della medicina cinese, l’agopuntura trova applicazione dal trattamento dei malesseri più comuni fino alle patologie acute o croniche: patologie muscolo-tendinee, lesioni, mal di schiena, dolore cronico ed emicrania, patologie psichiche come ansia, stress, depressione, insonnia e dipendenze, nonché patologie organiche quali problemi digestivi, allergie, sindrome premestruale, sintomi della menopausa e infertilità, con programmi di cura adatti a tutte le età, dai bambini agli adulti.'
+      'Utilizzata negli ultimi cinquemila anni attraverso le pratiche antiche e olistiche della medicina cinese, l’agopuntura trova applicazione dal trattamento dei malesseri più comuni fino alle patologie acute o croniche: patologie muscolo-tendinee, lesioni, mal di schiena, dolore cronico ed emicrania, patologie psichiche come ansia, stress, depressione, insonnia e dipendenze, nonché patologie organiche quali problemi digestivi, allergie, sindrome premestruale, sintomi della menopausa e infertilità, con programmi di cura personalizzati.'
     ],
     services: [
       'Sedute di agopuntura per il ripristino dell’equilibrio energetico lungo i meridiani',
@@ -101,7 +101,7 @@ export const PROFESSIONISTI: Professional[] = [
       'Supporto per patologie psichiche ed emotive: ansia, stress, depressione, insonnia e dipendenze',
       'Trattamento di patologie organiche: problemi digestivi e allergie',
       'Trattamento per sindrome premestruale, sintomi della menopausa e infertilità',
-      'Programmi di cura personalizzati adatti a tutte le età, dai bambini agli adulti'
+      'Programmi di cura personalizzati'
     ],
     curriculumVitae: {
       experienceYears: 'Oltre 40 anni di esperienza medica (dal 1982)',
@@ -188,41 +188,48 @@ export const PROFESSIONISTI: Professional[] = [
     phone: '334 3937737',
     email: 'Osteopata.mirkosacrato@gmail.com',
     mioDottoreUrl: 'https://www.miodottore.it/profilo/mirko-sacrato',
+    googleMapsUrl: 'https://www.google.com/maps/place/OSTEOPATA+D.O+mROI+%7C+Mirko+Sacrato/@45.5403931,9.1048564,17z/data=!3m1!4b1!4m6!3m5!1s0x4786bfbddf81620b:0x96e167dced08c3d7!8m2!3d45.5403931!4d9.1074313!16s%2Fg%2F11xych0kf2?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D',
     photoUrl: '/images/mirkos.webp',
     shortDescription: 'Osteopata D.O. m.ROI (Tessera n° 5711) con formazione SOMA Milano. Trattamento manuale muscolo-scheletrico, viscerale, cranio-sacrale e stomatognatico.',
-    fullBio: 'Mirko Sacrato è Osteopata D.O. m.ROI, membro del Registro degli Osteopati d’Italia (Tessera n° 5711), formatosi presso SOMA Istituto Osteopatia Milano con competenze specialistiche nella valutazione e nel trattamento manuale dei disturbi del sistema muscolo-scheletrico, viscerale, cranio-sacrale e stomatognatico. Il suo approccio si fonda sui principi dell’osteopatia classica e sulle più aggiornate evidenze scientifiche, con l’obiettivo di favorire i processi di autoregolazione e recupero funzionale del corpo, ricercando la causa del sintomo e considerando il corpo come un’unica unità. Attraverso un’analisi clinica approfondita e l’impiego di tecniche manuali specifiche, elabora piani di trattamento individualizzati per adulti e bambini. Nel corso del percorso quinquennale ha svolto tirocini in diversi ospedali milanesi e corsi di leukotaping e taping anaelastico sportivo, realizzando la tesi clinica "Efficacia del trattamento manipolativo osteopatico in pazienti con fibromialgia, studio randomizzato cross-over" presso gli ambulatori SOMA in collaborazione con ALOMAR.',
+    fullBio: 'Mirko Sacrato è Osteopata D.O. m.ROI, membro del Registro degli Osteopati d’Italia (Tessera n° 5711), formatosi presso SOMA Istituto Osteopatia Milano con competenze specialistiche nella valutazione e nel trattamento manuale dei disturbi del sistema muscolo-scheletrico, viscerale, cranio-sacrale e stomatognatico. Il suo approccio si fonda sui principi dell’osteopatia classica e sulle più aggiornate evidenze scientifiche, con l’obiettivo di favorire i processi di autoregolazione e recupero funzionale del corpo, ricercando la causa del sintomo e considerando il corpo come un’unica unità. Attraverso un’analisi clinica approfondita e l’impiego di tecniche manuali specifiche, elabora piani di trattamento individualizzati per adulti e bambini.',
     bioParagraphs: [
       'Mirko Sacrato è Osteopata D.O. m.ROI, membro del Registro degli Osteopati d’Italia (Tessera n° 5711), con formazione conseguita presso SOMA Istituto Osteopatia Milano.',
       'Possiede competenze specialistiche nella valutazione e nel trattamento manuale dei disturbi del sistema muscolo-scheletrico, viscerale, cranio-sacrale e stomatognatico.',
       'Il suo approccio si fonda sui principi dell’osteopatia classica e sulle più aggiornate evidenze scientifiche, con l’obiettivo di favorire i processi di autoregolazione e recupero funzionale del corpo, ricercando la causa primaria del sintomo e considerando l’organismo nella sua totalità.',
-      'Attraverso un’analisi clinica approfondita e tecniche manuali specifiche, elabora percorsi di trattamento individualizzati calibrati sulle esigenze di adulti e bambini.',
-      'Durante i 5 anni di studio ha frequentato corsi avanzati di leukotaping, taping anaelastico sportivo e tirocini in diversi ospedali di Milano. Ha svolto la tesi di ricerca dal titolo "Efficacia del trattamento manipolativo osteopatico in pazienti con fibromialgia, studio randomizzato cross-over" presso gli ambulatori SOMA in collaborazione con l’Associazione Lombarda dei Malati Reumatici (ALOMAR).'
+      'Attraverso un’analisi clinica approfondita e tecniche manuali specifiche, elabora percorsi di trattamento individualizzati calibrati sulle esigenze di adulti e bambini.'
     ],
     services: [
       'Valutazione e trattamento di disfunzioni articolari e muscolari',
       'Trattamento di lombalgie, cervicalgie, dorsalgie e colpi di frusta',
       'Correzione di problematiche posturali e sindromi da overuse',
       'Disturbi funzionali viscerali e cefalee muscolo-tensive',
-      'Problematiche del sistema stomatognatico (disturbi ATM, bruxismo, tensioni oro-facciali)',
+      'Problematiche del sistema stomatognatico e patologie cranio-mandibolari (disturbi ATM, bruxismo, tensioni oro-facciali)',
       'Supporto osteopatico in gravidanza e nel post-partum',
       'Prevenzione e ottimizzazione della performance nello sportivo (leukotaping e taping anaelastico sportivo)'
     ],
     curriculumVitae: {
+      experienceYears: 'Attività clinica dal 2019',
       experiences: [
-        'Attività clinica privata come Osteopata D.O. per adulti e bambini presso Studio 4M (Bollate)',
-        'Tirocini clinici formativi presso diversi ospedali di Milano durante il percorso quinquennale SOMA',
-        'Tesi sperimentale e studio clinico randomizzato cross-over: "Efficacia del trattamento manipolativo osteopatico in pazienti con fibromialgia" con ALOMAR'
+        'Osteopata D.O. presso Studio Professionale 4M – Bollate',
+        '2019 – Attuale: Osteopata D.O. presso Studio Castelli-Sacrato – Bollate',
+        '2021 – Attuale: Osteopata D.O. presso FIT ACTIVE CISLAGO – Cislago',
+        '2020 – 2024: Osteopata D.O. prima squadra (categoria promozione) G.S.D. AFFORESE CALCIO – Milano',
+        '2014 – 2019: 1000 ore di tirocinio clinico pratico/osservazionale presso studi privati di docenti SOMA Istituto Osteopatia Milano e Clinica Comi – Milano'
       ],
       subSpecializations: [
         'Osteopatia muscolo-scheletrica, viscerale e cranio-sacrale',
-        'Sistema stomatognatico (ATM, bruxismo e tensioni oro-facciali)',
+        'Gestione delle patologie cranio-mandibolari e sistema stomatognatico (ATM, bruxismo e tensioni oro-facciali)',
+        'Osteopatia nello sport: tennis, padel e calcio (analisi del gesto atletico, prevenzione e trattamento infortuni)',
         'Supporto osteopatico in gravidanza e post-partum',
-        'Osteopatia sportiva, leukotaping e taping anaelastico'
+        'Leukotaping Method e Taping anaelastico sportivo'
       ],
       academicMilestones: [
-        'Diploma in Osteopatia D.O. – SOMA Istituto Osteopatia Milano (corso di 5 anni)',
-        'Iscrizione al Registro degli Osteopati d’Italia (m.ROI Tessera n° 5711)',
-        'Corso di specializzazione in Leukotaping e Taping anaelastico sportivo'
+        '2024: Tennis e padel: corso di formazione per osteopati – TEAM VAZZOLA, Lissone (Analisi del modello di prestazione nel tennis e nel padel, analisi video gesti atletici, prevenzione e trattamento dei principali infortuni)',
+        '2024: Gestione delle patologie cranio-mandibolari – 3S FORMAZIONI OSTEOPATIA, Verona (Dott. Juan José Boscà)',
+        '2021: Corso Taping anaelastico sportivo – SOMA Istituto Osteopatia Milano, Milano',
+        '2014 – 2019: Diploma di Osteopata D.O. – SOMA Istituto Osteopatia Milano, Milano (Tesi: "Efficacia del trattamento manipolativo osteopatico in pazienti con FIBROMIALGIA – studio randomizzato controllato cross-over" in collaborazione con ALOMAR)',
+        '2018: Corso Leukotaping Method – SOMA Istituto Osteopatia Milano, Milano',
+        'Iscrizione al Registro degli Osteopati d’Italia (m.ROI Tessera n° 5711)'
       ]
     },
     consultationDays: 'Riceve su appuntamento',
@@ -238,47 +245,45 @@ export const PROFESSIONISTI: Professional[] = [
     title: 'Dr',
     firstName: 'Davide Maria',
     lastName: 'Condoleo',
-    role: 'Fisioterapista e Operatore in Discipline Bio-Naturali',
+    role: 'Fisioterapista perfezionato in Osteopatia',
     category: 'riabilitazione',
     categoryLabel: 'Fisioterapia',
     phone: '329 8193901',
     mioDottoreUrl: 'https://www.miodottore.it/profilo/davide-maria-condoleo',
     photoUrl: '/images/davidemaria.webp',
-    shortDescription: 'Fisioterapista con diploma in Osteopatia e operatore in discipline bio-naturali specializzato in tecniche osteopatiche olistiche (Neuro Osteopatia®), traumatologia sportiva e riabilitazione.',
-    fullBio: 'Il Dott. Davide Maria Condoleo è Fisioterapista con diploma in Osteopatia e operatore in discipline bio-naturali specializzato in tecniche osteopatiche olistiche, formato in Neuro Osteopatia® presso l’accademia Aifromm di Bergamo. Promuove un’idea di salute legata alla cura e al benessere globale della persona, secondo una visione di medicina integrata, collaborando con vari specialisti tra cui ortopedici, gnatologi e psicologi per una gestione dei pazienti a 360°. Ha lavorato presso vari ambulatori e centri medici di Milano e dell’Hinterland ed è specializzato nella gestione delle problematiche muscolo-scheletriche (cervicali, lombalgie, colpi di frusta, tendiniti, contratture, torcicollo e artrosi), neurologiche, nei trattamenti di riabilitazione post-chirurgica e nella traumatologia sportiva, ambito in cui ha maturato esperienza anche nel calcio femminile di Serie B e C. L’obiettivo del suo lavoro è riabilitare il paziente ed educarlo attraverso fisioterapia, fisiokinesiterapia e ginnastica posturale per favorire una miglior qualità della vita.',
+    shortDescription: 'Fisioterapista perfezionato in Osteopatia, formato in Neuro Osteopatia® e Riflessologia Olografica® presso l’accademia Aifromm di Bergamo. Riabilitazione e traumatologia sportiva.',
+    fullBio: 'Il Dott. Davide Maria Condoleo è Fisioterapista perfezionato in Osteopatia, formato in Neuro Osteopatia® e Riflessologia Olografica® presso l’accademia Aifromm di Bergamo. Promuove un’idea di salute legata alla cura e al benessere globale della persona, secondo una visione di integrazione terapeutica, collaborando con vari specialisti tra cui ortopedici, gnatologi e psicologi per una gestione dei pazienti a 360°. Ha lavorato presso vari ambulatori e centri medici di Milano e dell’Hinterland ed è specializzato nella gestione delle problematiche muscolo-scheletriche (lombalgie, cervicalgie, tendiniti, contratture e artrosi), delle problematiche neurologiche, nei trattamenti di riabilitazione post-chirurgica e nella traumatologia sportiva, ambito in cui ha maturato esperienza anche nel calcio femminile di Serie B e C. L’obiettivo del suo lavoro è riabilitare il paziente ed educarlo attraverso fisioterapia, fisiokinesiterapia, esercizio terapeutico e ginnastica posturale per favorire una miglior qualità della vita.',
     bioParagraphs: [
-      'Il Dott. Davide Maria Condoleo è Fisioterapista con diploma in Osteopatia e operatore in discipline bio-naturali specializzato in tecniche osteopatiche olistiche, formato in Neuro Osteopatia® presso l’accademia Aifromm di Bergamo.',
-      'Promuove un’idea di salute legata alla cura e al benessere globale della persona, secondo una visione di medicina integrata. Collabora attivamente con vari specialisti, tra cui gnatologi, ortopedici e psicologi, per garantire una presa in carico e una gestione dei pazienti a 360°.',
-      'Ha lavorato presso vari ambulatori e centri medici di Milano e dell’Hinterland, acquisendo specifiche competenze nella gestione delle problematiche muscolo-scheletriche (lombalgie, cervicali, colpi di frusta, tendiniti, contratture, torcicollo e artrosi), nelle problematiche neurologiche, nei trattamenti di riabilitazione post-chirurgica e nella traumatologia sportiva, con esperienza maturata nel calcio femminile di Serie B e C.',
-      'Attraverso percorsi di fisioterapia, fisiokinesiterapia, esercizi e ginnastica posturale, il suo obiettivo è quello di riabilitare il paziente e di educarlo per favorire una miglior qualità della vita, lavorando in sinergia con gli altri professionisti in una visione del benessere a 360°.'
+      'Il Dott. Davide Maria Condoleo è Fisioterapista perfezionato in Osteopatia, formato in Neuro Osteopatia® e Riflessologia Olografica® presso l’accademia Aifromm di Bergamo.',
+      'Promuove un’idea di salute legata alla cura e al benessere globale della persona, secondo una visione di integrazione terapeutica. Collabora attivamente con vari specialisti, tra cui gnatologi, ortopedici e psicologi, per garantire una presa in carico e una gestione dei pazienti a 360°.',
+      'Ha lavorato presso vari ambulatori e centri medici di Milano e dell’Hinterland, acquisendo specifiche competenze nella gestione delle problematiche muscolo-scheletriche (lombalgie, cervicalgie, tendiniti, contratture e artrosi), delle problematiche neurologiche, nei trattamenti di riabilitazione post-chirurgica e nella traumatologia sportiva, con esperienza maturata nel calcio femminile di Serie B e C.',
+      'Attraverso percorsi di fisioterapia, fisiokinesiterapia, esercizio terapeutico e ginnastica posturale, il suo obiettivo è quello di riabilitare il paziente e di educarlo per favorire una miglior qualità della vita, lavorando in sinergia con gli altri professionisti in una visione del benessere a 360°.'
     ],
     services: [
       'Fisioterapia, fisiokinesiterapia e riabilitazione post-chirurgica',
-      'Tecniche osteopatiche olistiche e Neuro Osteopatia®',
-      'Gestione di patologie muscolo-scheletriche (cervicali, lombalgie, colpi di frusta, tendinite, contrattura, torcicollo, artrosi)',
+      'Neuro Osteopatia® e Riflessologia Olografica®',
+      'Gestione delle problematiche muscolo-scheletriche (lombalgie, cervicalgie, tendiniti, contratture e artrosi)',
       'Riabilitazione per problematiche neurologiche e traumatologia sportiva',
-      'Ginnastica posturale, esercizi posturali ed educazione del paziente',
+      'Esercizio terapeutico, ginnastica posturale ed educazione del paziente',
       'Gestione integrata a 360° in collaborazione con ortopedici, gnatologi e psicologi'
     ],
     curriculumVitae: {
       experiences: [
-        'Fisioterapista e Operatore in Discipline Bio-Naturali presso Studio Professionale 4M (Bollate)',
+        'Fisioterapista perfezionato in Osteopatia presso Studio Professionale 4M (Bollate)',
         'Attività clinica presso vari ambulatori e centri medici di Milano e dell’Hinterland',
         'Esperienza in traumatologia sportiva nel calcio femminile di Serie B e C',
         'Collaborazione multidisciplinare con ortopedici, gnatologi e psicologi per la gestione del paziente a 360°'
       ],
       subSpecializations: [
         'Fisioterapia, fisiokinesiterapia e riabilitazione post-chirurgica',
-        'Tecniche osteopatiche olistiche e Neuro Osteopatia®',
+        'Neuro Osteopatia® e Riflessologia Olografica®',
         'Ortopedia e traumatologia del sistema motorio e sportiva',
         'Problematiche muscolo-scheletriche e neurologiche',
-        'Esercizi posturali e ginnastica posturale'
+        'Esercizio terapeutico e ginnastica posturale'
       ],
       academicMilestones: [
-        'Fisioterapista',
-        'Diploma in Osteopatia',
-        'Formazione in Neuro Osteopatia® – Accademia Aifromm di Bergamo',
-        'Operatore in Discipline Bio-Naturali specializzato in tecniche osteopatiche olistiche'
+        'Fisioterapista perfezionato in Osteopatia',
+        'Formazione in Neuro Osteopatia® e Riflessologia Olografica® – Accademia Aifromm di Bergamo'
       ]
     },
     consultationDays: 'Riceve su appuntamento',
@@ -405,40 +410,42 @@ export const PROFESSIONISTI: Professional[] = [
     title: 'Dr.ssa',
     firstName: 'Barbara',
     lastName: 'Palmieri',
-    role: 'Psicologa e Psicoterapeuta a orientamento psicodinamico',
+    role: 'Psicologa Clinica e Psicoterapeuta psicodinamica',
     category: 'psicologia',
     categoryLabel: 'Psicologia & Psicoterapia',
     phone: '329 1292230',
     photoUrl: '/images/barbarapalmieri.webp',
-    shortDescription: 'Psicologa e psicoterapeuta a orientamento psicodinamico. Percorsi di cura individuali per adulti, adolescenti e bambini, esperienza ventennale a sostegno di minori e famiglie e approccio EMDR per i traumi.',
-    fullBio: 'La Dr.ssa Barbara Palmieri è Psicologa e Psicoterapeuta a orientamento psicodinamico. Presso lo Studio Professionale 4M a Bollate offre percorsi di cura individuali rivolti ad adulti, adolescenti e bambini che si trovano ad affrontare periodi di vita critici e dolorosi, proponendo uno spazio clinico di ascolto e di elaborazione secondo la prospettiva psicodinamica. Nel corso della sua attività professionale ha maturato una solida esperienza nei servizi pubblici, dove gestisce da vent’anni interventi di sostegno dedicati ai minori e alle famiglie. All’interno della pratica clinica e psicoterapeutica utilizza inoltre l’approccio EMDR per il trattamento dei traumi.',
+    shortDescription: 'Psicologa Clinica e Psicoterapeuta psicodinamica con pluriennale esperienza nella tutela dei minori, sostegno alla genitorialità, psicologia clinica e psicoterapia individuale per adulti, adolescenti e bambini. Approccio EMDR.',
+    fullBio: 'La Dr.ssa Barbara Palmieri è Psicologa Clinica e Psicoterapeuta psicodinamica con pluriennale esperienza nell’ambito della tutela dei minori, del sostegno alla genitorialità, della psicologia clinica e della psicoterapia individuale degli adulti nelle diverse fasi di vita e nei momenti di crisi. Opera in contesti istituzionali pubblici e in studi privati, avendo maturato competenze specialistiche nei percorsi di sostegno psicoterapeutico individuale, nella consultazione psicopedagogica e nella conduzione di numerosi gruppi di supporto alla genitorialità nella fascia 0–18 anni. Si occupa inoltre di valutazioni psicodiagnostiche su minori ed è formata in tecniche di intervento sul trauma con approccio EMDR.',
     bioParagraphs: [
-      'La Dr.ssa Barbara Palmieri è Psicologa e Psicoterapeuta a orientamento psicodinamico e svolge la propria attività clinica su appuntamento presso lo Studio Professionale 4M di Bollate.',
-      'Offre percorsi di cura individuali pensati per adulti, adolescenti e bambini che affrontano periodi di vita critici e dolorosi, accompagnando ciascuna persona in un percorso psicoterapeutico calibrato sulle specifiche esigenze della fase di vita attraversata.',
-      'Accanto all’attività clinica individuale, gestisce da vent’anni interventi di sostegno per minori e famiglie all’interno dei servizi pubblici, un’esperienza ventennale che arricchisce il lavoro di presa in carico delle fragilità evolutive, personali e familiari.',
-      'Nella propria pratica clinica utilizza inoltre l’approccio EMDR per il trattamento e l’elaborazione dei traumi.'
+      'La Dr.ssa Barbara Palmieri è Psicologa Clinica e Psicoterapeuta psicodinamica con pluriennale esperienza nell’ambito della tutela dei minori, del sostegno alla genitorialità, della psicologia clinica e della psicoterapia individuale degli adulti nelle diverse fasi di vita e nei momenti di crisi.',
+      'Opera in contesti istituzionali pubblici e in studi privati, avendo maturato competenze specialistiche nei percorsi di sostegno psicoterapeutico individuale, nella consultazione psicopedagogica e nella conduzione di numerosi gruppi di supporto alla genitorialità nella fascia 0–18 anni.',
+      'Si occupa inoltre di valutazioni psicodiagnostiche su minori ed è formata in tecniche di intervento sul trauma con approccio EMDR.'
     ],
     services: [
-      'Percorsi di cura e psicoterapia individuali per adulti che affrontano periodi di vita critici e dolorosi',
-      'Percorsi di cura individuali dedicati ad adolescenti e bambini',
-      'Interventi di sostegno psicologico per minori e famiglie',
-      'Trattamento psicoterapeutico dei traumi con approccio EMDR'
+      'Sostegno Psicologico e Psicoterapia: conduzione di percorsi clinici e psicoterapeutici rivolti ad adulti, adolescenti e bambini per la gestione del disagio emotivo e relazionale',
+      'Tutela dei minori e sostegno genitoriale, osservazioni cliniche e valutazioni psicodiagnostiche nell’età evolutiva e nelle competenze genitoriali',
+      'Consultazione psicopedagogica e conduzione di gruppi di supporto alla genitorialità nella fascia 0–18 anni',
+      'Conduzione di Gruppi: progettazione e facilitazione di gruppi di sostegno, parent training, gruppi di parola per figli di genitori separati, gruppi di auto-aiuto e percorsi all’interno di programmi di prevenzione istituzionale (PIPPI)',
+      'Intervento sul trauma con metodo EMDR'
     ],
     curriculumVitae: {
-      experienceYears: '20 anni di esperienza nei servizi pubblici',
+      experienceYears: 'Esperienza pluriennale in contesti pubblici e privati',
       experiences: [
-        'Attività clinica di Psicologa e Psicoterapeuta per adulti, adolescenti e bambini presso Studio Professionale 4M (Bollate)',
-        'Gestione da vent’anni di interventi di sostegno per minori e famiglie nei servizi pubblici'
+        'Attività clinica e psicoterapeutica in studio privato presso Studio Professionale 4M (Bollate) e in contesti istituzionali pubblici',
+        'Percorsi di sostegno psicoterapeutico individuale, consultazione psicopedagogica e valutazioni psicodiagnostiche su minori',
+        'Progettazione e conduzione di gruppi di supporto alla genitorialità (fascia 0–18 anni), parent training, gruppi di parola per figli di genitori separati, gruppi di auto-aiuto e programmi di prevenzione istituzionale (PIPPI)'
       ],
       subSpecializations: [
-        'Psicoterapia a orientamento psicodinamico',
-        'Percorsi di cura individuali per adulti, adolescenti e bambini',
-        'Sostegno per minori e famiglie',
-        'Approccio EMDR per il trattamento dei traumi'
+        'Sostegno Psicologico e Psicoterapia psicodinamica (adulti, adolescenti, bambini)',
+        'Tutela dei minori, sostegno genitoriale e consultazione psicopedagogica',
+        'Osservazioni cliniche e valutazioni psicodiagnostiche nell’età evolutiva e nelle competenze genitoriali',
+        'Conduzione di gruppi di sostegno, parent training, gruppi di parola e programmi PIPPI',
+        'Intervento sul trauma con metodo EMDR'
       ],
       academicMilestones: [
-        'Psicologa e Psicoterapeuta a orientamento psicodinamico',
-        'Formazione nell’approccio EMDR per il trattamento dei traumi'
+        'Psicologa Clinica e Psicoterapeuta a orientamento psicodinamico',
+        'Formazione in tecniche di intervento sul trauma con approccio EMDR'
       ]
     },
     consultationDays: 'Riceve su appuntamento',
@@ -475,9 +482,10 @@ export const PROFESSIONISTI: Professional[] = [
       'Psicoterapia con metodo EMDR (Terapeuta EMDR)'
     ],
     curriculumVitae: {
-      experienceYears: '20 anni di esperienza nei servizi pubblici',
+      experienceYears: 'Iscritta all’Albo dal 2001 · 20 anni nei servizi pubblici',
       experiences: [
         'Attività clinica e psicoterapeutica per coppie, famiglie, adolescenti, giovani e adulti presso Studio Professionale 4M (Bollate)',
+        'Collabora come psicoterapeuta con il Cospes di Arese (Centro di Orientamento Scolastico, professionale e sociale) e il Centro EMDR di Rho',
         'Esperienza ventennale di lavoro nei servizi pubblici per l’aiuto ai minori e alle famiglie in difficoltà'
       ],
       subSpecializations: [
@@ -487,7 +495,9 @@ export const PROFESSIONISTI: Professional[] = [
         'Terapeuta EMDR'
       ],
       academicMilestones: [
-        'Psicologa e Psicoterapeuta con formazione sistemico-relazionale',
+        'Laurea in Psicologia presso l’Università Cattolica del Sacro Cuore di Milano',
+        'Iscrizione all’Albo degli Psicologi della Regione Lombardia n. 6149/2001',
+        'Specializzazione in Psicoterapia sistemico-relazionale presso la Scuola di Mara Selvini Palazzoli di Milano',
         'Qualifica di Terapeuta EMDR'
       ]
     },
@@ -508,40 +518,59 @@ export const PROFESSIONISTI: Professional[] = [
     category: 'psicologia',
     categoryLabel: 'Psicologia & Psicoterapia',
     email: 'maristellasantaguida@yahoo.it',
-    photoUrl: '/images/mariastellasantaguida.webp',
-    shortDescription: 'Psicologa dell’età evolutiva e psicoterapeuta sistemico-relazionale. Percorsi di terapia individuale, di coppia e familiare per bambini, adulti e sostegno genitoriale.',
-    fullBio: 'La Dr.ssa Maristella Santaguida è psicologa dell’età evolutiva e psicoterapeuta sistemico-relazionale. Si occupa di bambini, adulti, coppie e famiglie, offrendo uno spazio accogliente e senza giudizio per comprendere le proprie emozioni, affrontare difficoltà che possono generare ansia, frustrazione o tristezza e riscoprire le risorse necessarie a ritrovare il proprio equilibrio. La sua esperienza, maturata anche nei servizi pubblici che si occupano di minori e famiglie interessati da provvedimenti giudiziali, le ha insegnato l’importanza di guardare ogni persona nella complessità della sua storia e dei legami attraverso un ascolto empatico e attento. Intende la terapia come un percorso condiviso nel rispetto dei tempi e della storia di ciascuno, intervenendo su difficoltà relazionali, emotive ed evolutive, sostegno genitoriale, disturbi d’ansia, traumi, dipendenza affettiva, separazioni conflittuali e sintomi psicosomatici attraverso percorsi di terapia individuale, di coppia e familiare.',
+    photoUrl: '/images/mariastellaSantaguida2.webp',
+    shortDescription: 'Psicologa dell’età evolutiva e psicoterapeuta sistemico-relazionale con esperienza ventennale. Percorsi di terapia individuale, di coppia e familiare per bambini, adulti, sostegno genitoriale e CTP.',
+    fullBio: 'La Dr.ssa Maristella Santaguida è psicologa dell’età evolutiva e psicoterapeuta sistemico-relazionale con esperienza ventennale nell’ambito della psicologia clinica, della tutela dei minori e del lavoro con le famiglie. Si occupa di bambini, adulti, coppie e famiglie, offrendo uno spazio accogliente e senza giudizio per comprendere le proprie emozioni, affrontare difficoltà che possono generare ansia, frustrazione o tristezza e riscoprire le risorse necessarie a ritrovare il proprio equilibrio. La sua esperienza, maturata anche nei servizi pubblici che si occupano di minori e famiglie interessati da provvedimenti giudiziali, nella valutazione delle capacità genitoriali e come Consulente Tecnico di Parte (CTP), le ha insegnato l’importanza di guardare ogni persona nella complessità della sua storia e dei legami attraverso un ascolto empatico e attento. Intende la terapia come un percorso condiviso nel rispetto dei tempi e della storia di ciascuno, intervenendo su difficoltà relazionali, emotive ed evolutive, sostegno genitoriale, disturbi d’ansia, traumi, dipendenza affettiva, separazioni conflittuali e sintomi psicosomatici attraverso percorsi di terapia individuale, di coppia e familiare.',
     bioParagraphs: [
-      'La Dr.ssa Maristella Santaguida è psicologa dell’età evolutiva e psicoterapeuta sistemico-relazionale. Si occupa di bambini, adulti, coppie e famiglie.',
+      'La Dr.ssa Maristella Santaguida è psicologa dell’età evolutiva e psicoterapeuta sistemico-relazionale con esperienza ventennale nell’ambito della psicologia clinica, della tutela dei minori e del lavoro con le famiglie. Si occupa di bambini, adulti, coppie e famiglie.',
       '«Credo che ognuno di noi, nel corso della vita, possa attraversare momenti in cui tutto sembra più difficile: un cambiamento, una perdita, una separazione, una relazione in crisi o emozioni che faticano a trovare spazio e significato.»',
       'La sua esperienza, maturata anche nei servizi pubblici che si occupano di minori e famiglie interessati da provvedimenti giudiziali, le ha insegnato quanto sia importante guardare ogni persona nella complessità della sua storia e dei legami che la accompagnano attraverso un ascolto attento ed empatico.',
       'Offre uno spazio accogliente e senza giudizio, in cui poter comprendere le proprie emozioni, affrontare difficoltà che possono generare ansia, frustrazione, tristezza, per riscoprire le risorse necessarie a ritrovare il proprio equilibrio.',
       'Intende la terapia come un percorso da costruire insieme, nel rispetto dei tempi e della storia di ciascuno: un luogo in cui fermarsi, dare un nome a ciò che si prova, comprendere le proprie relazioni e scoprire nuove possibilità.',
-      'Si occupa di difficoltà relazionali, emotive ed evolutive, sostegno genitoriale, disturbi d’ansia, traumi, dipendenza affettiva, separazioni conflittuali e sintomi psicosomatici attraverso percorsi di terapia individuale, di coppia e familiare.'
+      'Si occupa di difficoltà relazionali, emotive ed evolutive, sostegno genitoriale, valutazione delle capacità genitoriali, disturbi d’ansia, traumi, dipendenza affettiva, separazioni conflittuali, Consulenza Tecnica di Parte (CTP) e sintomi psicosomatici attraverso percorsi di terapia individuale, di coppia e familiare.'
     ],
     services: [
-      'Percorsi di terapia individuale per bambini e adulti',
-      'Terapia di coppia e supporto nelle relazioni in crisi',
-      'Terapia familiare e percorsi di sostegno genitoriale',
-      'Interventi per disturbi d’ansia, traumi e sintomi psicosomatici',
-      'Supporto per dipendenza affettiva e separazioni conflittuali',
+      'Percorsi di psicoterapia individuale per bambini, adolescenti e adulti',
+      'Psicoterapia di coppia (anche in co-terapia) e supporto nelle relazioni in crisi',
+      'Psicoterapia familiare e percorsi di sostegno alla genitorialità',
+      'Consulenza Tecnica di Parte (CTP) in separazioni, divorzi, conflittualità familiare e affidamento dei figli',
+      'Valutazione delle capacità genitoriali, psicodiagnosi e assessment clinico',
+      'Interventi per disturbi d’ansia, traumi, dipendenza affettiva e sintomi psicosomatici',
       'Trattamento delle difficoltà relazionali, emotive ed evolutive'
     ],
     curriculumVitae: {
+      experienceYears: 'Esperienza ventennale · Iscritta all’Albo dal 2006',
       experiences: [
-        'Attività clinica e psicoterapeutica per bambini, adulti, coppie e famiglie presso Studio Professionale 4M (Bollate)',
-        'Esperienza nei servizi pubblici che si occupano di minori e famiglie interessati da provvedimenti giudiziali'
+        'Dal 2008: Psicoterapeuta in studio privato (Milano, Rho e Studio Professionale 4M di Bollate) – Colloqui psicologici, psicoterapia individuale, familiare e di coppia (anche in collaborazione con co-terapeuta)',
+        'Dal settembre 2026: Psicologa – Servizio Tutela Minori, Servizi alla Persona – Azienda Speciale Consortile del territorio magentino (presa in carico di minorenni in procedimenti di penale minorile e nuclei familiari sottoposti a provvedimenti del Tribunale per i Minorenni e Ordinario, indagini psicosociali, valutazioni delle capacità genitoriali, audizione protetta)',
+        'Da luglio 2025: Psicologa presso Casa sostegno – Villaggio SOS di Saronno (sostegno e recupero della relazione tra minori e famiglia, incontri protetti richiesti dall’Autorità Giudiziaria, équipe multidisciplinare)',
+        'Maggio 2022 – Giugno 2025: Psicologa – Servizio Tutela Minori presso Comuni-Insieme per lo Sviluppo Sociale (Azienda Speciale Consortile del territorio bollatese) – Indagini psicosociali per l’Autorità Giudiziaria, valutazione capacità genitoriali, osservazione relazioni genitori-figli, visite domiciliari, relazioni psicosociali e progetto ministeriale P.I.P.P.I.',
+        'Gennaio 2013 – Aprile 2022: Psicologa – Gruppo Indagini Centrale, Comune di Milano (Cooperativa Spazio Aperto Servizi) – Indagini psicosociali su mandato dell’Autorità Giudiziaria, valutazione capacità genitoriali, progetti di intervento e relazioni psicosociali',
+        '2019 – 2022: Psicoterapeuta presso CTiF – Cura e Terapia per l’Infanzia e la Famiglia (Cooperativa Spazio Aperto Servizi, Milano) – Attività di psicoterapia familiare',
+        'Ottobre 2018 – Dicembre 2021: Psicologa – Équipe Centrale Tutela Minori SER.CO.P (Azienda Speciale dei Comuni del Rhodense) – Indagini psicosociali, psicodiagnosi, osservazione relazioni genitori-figli e valutazioni capacità genitoriali',
+        'Dal 2012: Consulente Tecnico di Parte (CTP) in situazioni di separazione, divorzio, conflittualità familiare e procedimenti relativi all’affidamento dei figli',
+        '2009 – 2018: Psicologa presso Spazio Neutro, Comune di Milano (Cooperativa Spazio Aperto Servizi) – Équipe dei casi del "Protetto" (maltrattamento e abuso) e "Multiproblematici", colloqui individuali, osservazione incontri e relazioni per l’Autorità Giudiziaria',
+        'Settembre 2013 – Luglio 2015: Supervisore delle équipe educative delle comunità mamma-bambino Mammamondo di Cabiate e Casa Ruth di Milano (CeAS, Milano)',
+        '2008 e 2010: Psicologa scolastica – Progetto Incontra (sportello psicologico presso I.P.S. Enrico Falck di Sesto San Giovanni) e Progetto di prevenzione della dispersione scolastica (scuola secondaria di primo grado di Assago) con Associazione Genitori si Diventa',
+        'Tirocini formativi (2004–2010): Consultorio Familiare "Gianna Beretta Molla" di Milano e CPS di Settimo Milanese (tirocinio psicoterapeutico, 2007–2010); Centro per il Trauma nell’Infanzia e nella Famiglia di Milano (2004–2005); Servizio Psichiatrico di Diagnosi e Cura ASL di Catanzaro (somministrazione test Rorschach e MMPI, 2004)'
       ],
       subSpecializations: [
-        'Psicoterapia sistemico-relazionale',
-        'Psicologia dell’età evolutiva',
-        'Terapia individuale, di coppia e familiare',
-        'Sostegno genitoriale e separazioni conflittuali',
-        'Difficoltà relazionali, emotive ed evolutive, disturbi d’ansia, traumi, dipendenza affettiva e sintomi psicosomatici'
+        'Psicologia clinica e psicoterapia individuale, familiare e di coppia (approccio sistemico-relazionale)',
+        'Tutela dei minori, sostegno alla genitorialità e valutazione delle capacità genitoriali',
+        'Indagini psicosociali su mandato dell’Autorità Giudiziaria e osservazione delle relazioni genitori-figli',
+        'Incontri protetti, Spazio Neutro e gestione di situazioni di maltrattamento, abuso e vulnerabilità familiare',
+        'Conflittualità familiare, separazioni, divorzi e Consulenza Tecnica di Parte (CTP)',
+        'Psicodiagnosi, assessment clinico e stesura di relazioni psicologiche, cliniche e psicosociali',
+        'Lavoro multidisciplinare con i servizi territoriali, progettazione di interventi e supervisione di équipe educative'
       ],
       academicMilestones: [
-        'Psicologa dell’Età Evolutiva',
-        'Psicoterapeuta Sistemico-Relazionale'
+        'Iscritta alla Sezione A dell’Ordine degli Psicologi della Lombardia dal 17 febbraio 2006, n. 03/9447',
+        '2006 – 2011: Specializzazione quadriennale in Psicoterapia Familiare – Scuola di Psicoterapia della Famiglia "Mara Selvini Palazzoli", Milano',
+        'Luglio 2005: Abilitazione alla professione di Psicologa – Università degli Studi di Torino',
+        '1999 – 2004: Laurea quinquennale in Psicologia (indirizzo Psicologia dello Sviluppo e dell’Educazione) – Università degli Studi di Pavia (Tesi sperimentale in Psicologia Dinamica: "Trasmissione transgenerazionale della violenza: riflessioni psicoanalitiche", realizzata attraverso due interviste ad A. de Mijolla e G. Mariotti)'
+      ],
+      publicationsAndConferences: [
+        'Pubblicazione: "Trasmissione transgenerazionale della violenza", pubblicato su Pedagogika.it, anno VII, n. 3, maggio-giugno 2004'
       ]
     },
     consultationDays: 'Riceve su appuntamento',

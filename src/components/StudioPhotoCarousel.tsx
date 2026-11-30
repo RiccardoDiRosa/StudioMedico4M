@@ -83,6 +83,7 @@ export const StudioPhotoCarousel: React.FC = () => {
                 alt={`${photo.title} - Ambienti e ambulatori dello Studio Professionale 4M a Bollate (MI)`}
                 className="w-full h-full object-cover"
                 loading={index === 0 ? 'eager' : 'lazy'}
+                decoding="async"
               />
             </div>
           );

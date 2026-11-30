@@ -16,6 +16,7 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({ service }) => {
             alt={`Servizio specialistico di ${service.title} - Studio Professionale 4M a Bollate`}
             className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
             loading="lazy"
+            decoding="async"
           />
         )}
         <div className="absolute inset-0 bg-gradient-to-t from-[#01579b]/40 via-transparent to-black/10 pointer-events-none" />

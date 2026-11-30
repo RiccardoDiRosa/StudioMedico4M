@@ -29,10 +29,34 @@ export const LoStudioPage: React.FC<LoStudioPageProps> = ({
 
   const loStudioSchema = {
     '@context': 'https://schema.org',
-    '@type': 'AboutPage',
-    'name': 'Lo Studio Professionale 4M a Bollate | I professionisti e la struttura',
-    'description': 'Informazioni sullo Studio Professionale 4M a Bollate (MI). Sede di professionisti della salute e del benessere.',
-    'url': `${STUDIO_CONFIG.canonicalBaseUrl}/lo-studio`
+    '@graph': [
+      {
+        '@type': 'BreadcrumbList',
+        'itemListElement': [
+          {
+            '@type': 'ListItem',
+            'position': 1,
+            'name': 'Home',
+            'item': `${STUDIO_CONFIG.canonicalBaseUrl}/`
+          },
+          {
+            '@type': 'ListItem',
+            'position': 2,
+            'name': 'Lo Studio',
+            'item': `${STUDIO_CONFIG.canonicalBaseUrl}/lo-studio`
+          }
+        ]
+      },
+      {
+        '@type': 'AboutPage',
+        'name': 'Lo Studio Professionale 4M a Bollate | I professionisti e la struttura',
+        'description': 'Informazioni sullo Studio Professionale 4M a Bollate (MI) in Via Madonnina 17. Sede di liberi professionisti della salute, della riabilitazione e del benessere.',
+        'url': `${STUDIO_CONFIG.canonicalBaseUrl}/lo-studio`,
+        'mainEntity': {
+          '@id': `${STUDIO_CONFIG.canonicalBaseUrl}/#organization`
+        }
+      }
+    ]
   };
 
   return (

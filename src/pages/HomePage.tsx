@@ -39,89 +39,150 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProfessi
     }
   };
 
-  // Structured Data Schema for Local Medical Practice
+  const handleHeroCategoryClick = (categoryId: string) => {
+    setSelectedCategory(categoryId);
+    const element = document.getElementById('professionisti');
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
+  // Structured Data Schema (@graph: WebSite + ProfessionalService / MedicalBusiness)
   const homeSchema = {
     '@context': 'https://schema.org',
-    '@type': 'ProfessionalService',
-    'name': 'Studio Professionale 4M',
-    'description': 'Studio Professionale 4M a Bollate (MI). Studio di liberi professionisti per la salute e il benessere dove trovi specialisti indipendenti.',
-    'url': STUDIO_CONFIG.canonicalBaseUrl,
-    'slogan': STUDIO_CONFIG.payoff,
-    'address': {
-      '@type': 'PostalAddress',
-      'streetAddress': `${STUDIO_CONFIG.street} ${STUDIO_CONFIG.civic}`,
-      'addressLocality': STUDIO_CONFIG.city,
-      'addressRegion': STUDIO_CONFIG.province,
-      'postalCode': STUDIO_CONFIG.postalCode,
-      'addressCountry': 'IT'
-    },
-    'areaServed': {
-      '@type': 'AdministrativeArea',
-      'name': 'Bollate e provincia di Milano'
-    },
-    'hasOfferCatalog': {
-      '@type': 'OfferCatalog',
-      'name': 'Servizi Studio Professionale 4M',
-      'itemListElement': STUDIO_SERVICES.map((s, index) => ({
-        '@type': 'Offer',
-        'itemOffered': {
-          '@type': 'Service',
-          'name': s.title,
-          'description': s.shortDescription
+    '@graph': [
+      {
+        '@type': 'WebSite',
+        '@id': `${STUDIO_CONFIG.canonicalBaseUrl}/#website`,
+        'url': `${STUDIO_CONFIG.canonicalBaseUrl}/`,
+        'name': 'Studio Professionale 4M',
+        'description': 'Studio Professionale 4M a Bollate (MI): studio di liberi professionisti per la salute, la riabilitazione e il benessere psicofisico.',
+        'inLanguage': 'it-IT',
+        'publisher': {
+          '@id': `${STUDIO_CONFIG.canonicalBaseUrl}/#organization`
+        }
+      },
+      {
+        '@type': ['ProfessionalService', 'MedicalBusiness'],
+        '@id': `${STUDIO_CONFIG.canonicalBaseUrl}/#organization`,
+        'name': 'Studio Professionale 4M',
+        'alternateName': 'Studio 4M Bollate',
+        'description': 'Presso lo Studio Professionale 4M a Bollate operano liberi professionisti indipendenti specializzati in Ortopedia, Agopuntura, Fisioterapia, Osteopatia, Naturopatia e Riflessologia, Nutrizione, Psicologia e Psicoterapia, Plantari su misura.',
+        'url': `${STUDIO_CONFIG.canonicalBaseUrl}/`,
+        'slogan': STUDIO_CONFIG.payoff,
+        'image': `${STUDIO_CONFIG.canonicalBaseUrl}/images/studio/studiohome.webp`,
+        'logo': `${STUDIO_CONFIG.canonicalBaseUrl}/images/logo/studio-medico-4m-emblem.png`,
+        'hasMap': STUDIO_CONFIG.googleMapsUrl,
+        'address': {
+          '@type': 'PostalAddress',
+          'streetAddress': `${STUDIO_CONFIG.street} ${STUDIO_CONFIG.civic}`,
+          'addressLocality': STUDIO_CONFIG.city,
+          'addressRegion': STUDIO_CONFIG.province,
+          'postalCode': STUDIO_CONFIG.postalCode,
+          'addressCountry': 'IT'
         },
-        'position': index + 1
-      }))
-    }
+        'geo': {
+          '@type': 'GeoCoordinates',
+          'latitude': 45.5403931,
+          'longitude': 9.1074313
+        },
+        'areaServed': [
+          { '@type': 'City', 'name': 'Bollate' },
+          { '@type': 'City', 'name': 'Milano' },
+          { '@type': 'City', 'name': 'Rho' },
+          { '@type': 'City', 'name': 'Novate Milanese' },
+          { '@type': 'City', 'name': 'Baranzate' },
+          { '@type': 'City', 'name': 'Senago' },
+          { '@type': 'City', 'name': 'Cormano' }
+        ],
+        'member': PROFESSIONISTI.map((p) => ({
+          '@type': 'Person',
+          'name': `${p.title} ${p.firstName} ${p.lastName}`,
+          'jobTitle': p.role,
+          'url': `${STUDIO_CONFIG.canonicalBaseUrl}/professionisti/${p.slug}`
+        })),
+        'hasOfferCatalog': {
+          '@type': 'OfferCatalog',
+          'name': 'Aree Specialistiche e Servizi Studio Professionale 4M',
+          'itemListElement': STUDIO_SERVICES.map((s, index) => ({
+            '@type': 'Offer',
+            'itemOffered': {
+              '@type': 'Service',
+              'name': s.title,
+              'description': s.shortDescription
+            },
+            'position': index + 1
+          }))
+        }
+      }
+    ]
   };
 
   return (
     <>
       <SEOHead
         title="Studio Professionale 4M a Bollate | Professionisti e servizi per la salute"
-        description="Studio Professionale 4M a Bollate (MI): studio di liberi professionisti per la salute e il benessere. Ortopedia, Fisioterapia, Osteopatia, Nutrizione, Psicologia."
+        description="Studio Professionale 4M a Bollate (MI) in Via Madonnina 17: studio di liberi professionisti per la salute e il benessere. Ortopedia, Agopuntura, Fisioterapia, Osteopatia, Naturopatia, Nutrizione, Psicologia e Plantari."
         canonicalPath="/"
         schemaJson={homeSchema}
       />
 
-      {/* 1. HERO SECTION */}
-      <section className="relative bg-gradient-to-b from-[#b3e5fc]/35 via-white to-[#f4f9fd] pt-4 sm:pt-12 lg:pt-16 pb-6 sm:pb-16 lg:pb-24 overflow-hidden">
-        {/* Subtle background decorative shapes with palette colors */}
-        <div className="absolute top-0 right-0 -mr-24 -mt-24 w-96 h-96 rounded-full bg-[#039be5]/15 blur-3xl pointer-events-none" />
-        <div className="absolute bottom-10 left-0 -ml-24 w-80 h-80 rounded-full bg-[#b3e5fc]/50 blur-2xl pointer-events-none" />
+      {/* 1. HERO SECTION - LUMINOUS LIGHT-AZURE IMMERSIVE ARCHITECTURAL SHOWCASE */}
+      <section className="relative bg-[#f0f9ff] overflow-hidden group/hero border-b border-[#b3e5fc]/60">
+        
+        {/* ========================================================= */}
+        {/* MOBILE FULL-SCREEN HERO VIEW (< lg)                       */}
+        {/* ========================================================= */}
+        <div className="block lg:hidden relative flex flex-col bg-gradient-to-b from-[#e0f2fe]/60 via-[#f0f9ff] to-white">
+          
+          {/* Upper/Middle Immersive Studio Photo with Gentle Edge Blend and Wide Framing */}
+          <div className="relative w-full aspect-[16/10] sm:aspect-[16/9] max-h-[380px] overflow-hidden shrink-0">
+            <img
+              src="/images/studio/studiohome.webp"
+              alt="Interni, ambulatori e spazi specialistici dello Studio Professionale 4M a Bollate (Milano)"
+              className="w-full h-full object-cover object-[60%_center]"
+              loading="eager"
+              fetchPriority="high"
+            />
+            {/* Top very light atmospheric fade */}
+            <div className="absolute inset-x-0 top-0 h-8 bg-gradient-to-b from-[#e0f2fe]/30 to-transparent pointer-events-none" />
+            
+            {/* Bottom delicate feathered edge (soft transition without hard cut) */}
+            <div className="absolute inset-x-0 bottom-0 h-10 bg-gradient-to-t from-[#f0f9ff] via-[#f0f9ff]/40 to-transparent pointer-events-none" />
 
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            {/* Floating Top Location Pill over the image (compact & discreet) */}
+            <div className="absolute top-2.5 left-3 z-10">
+              <div className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-white/80 backdrop-blur-sm border border-[#b3e5fc]/80 text-[10px] font-semibold text-[#01579b] shadow-xs">
+                <MapPin className="w-2.5 h-2.5 text-[#039be5] shrink-0" aria-hidden="true" />
+                <span>Bollate · Via Madonnina 17</span>
+              </div>
+            </div>
+          </div>
 
-          {/* ========================================================= */}
-          {/* MOBILE HERO VIEW (< lg) - Optimized for First Impression  */}
-          {/* ========================================================= */}
-          <div className="block lg:hidden">
-            {/* Top location kicker */}
-            <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#b3e5fc]/50 border border-[#039be5]/30 text-[11px] font-semibold tracking-wide uppercase text-[#01579b]">
-              <MapPin className="w-3 h-3 text-[#039be5]" aria-hidden="true" />
-              <span>Bollate · Via Madonnina 17</span>
+          {/* Lower Editorial Stage (Luminous light-blue background, compact rhythm) */}
+          <div className="relative z-10 px-4 pt-2 pb-4 flex flex-col space-y-2.5">
+            
+            {/* Monumental Mobile Headline & Payoff */}
+            <div>
+              <span className="inline-block text-[10px] font-bold uppercase tracking-[0.2em] text-[#0277bd] mb-0.5">
+                Studio Professionale · Salute e Benessere
+              </span>
+              <div className="text-3xl sm:text-4xl font-normal text-[#01579b] tracking-tight leading-[1.08] font-heading">
+                Studio{' '}
+                <span className="font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#01579b] via-[#0277bd] to-[#039be5] font-brand tracking-wide inline-flex items-baseline lining-nums">
+                  <span>4</span><span>M</span>
+                </span>
+              </div>
+              <p className="text-base sm:text-lg text-[#0277bd] font-serif italic mt-0.5 font-medium">
+                “Dove mente e corpo ritrovano equilibrio”
+              </p>
+              <p className="text-xs text-slate-600 leading-relaxed mt-1.5">
+                Un unico spazio riservato e accogliente a Bollate dove specialisti della salute e del benessere collaborano per prendersi cura della persona.
+              </p>
             </div>
 
-            {/* Mobile Title & Payoff */}
-            <h1 className="text-2xl sm:text-4xl font-normal text-[#01579b] tracking-tight leading-tight font-heading mt-2">
-              Studio <span className="font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#01579b] via-[#0277bd] to-[#039be5] font-brand tracking-wide inline-flex items-baseline lining-nums"><span className="inline-block">4</span><span className="inline-block">M</span></span>
-            </h1>
-            <p className="text-sm sm:text-lg text-[#0277bd] font-serif italic mt-0.5 font-medium">
-              “Dove mente e corpo ritrovano equilibrio”
-            </p>
-
-            {/* HERO VISUAL STUDIO SHOWCASE CARD - Mobile Above-the-fold */}
-            <div className="relative mt-3 mb-3 rounded-2xl overflow-hidden shadow-md bg-white group">
-              <img
-                src="/images/studio/studiohome.webp"
-                alt="Interni, ambulatori e spazi specialistici dello Studio Professionale 4M a Bollate (Milano)"
-                className="w-full h-auto block transition-transform duration-700 ease-out group-hover:scale-105"
-                loading="eager"
-                fetchPriority="high"
-              />
-            </div>
-
-            {/* Mobile Action Buttons */}
-            <div className="grid grid-cols-2 gap-2 pt-0.5">
+            {/* Mobile Primary CTAs */}
+            <div className="grid grid-cols-2 gap-2">
               <a
                 href="#professionisti"
                 onClick={(e) => scrollToSection(e, 'professionisti')}
@@ -142,119 +203,195 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProfessi
               </a>
             </div>
 
-            {/* Mobile Holistic Emblem Card */}
-            <div className="mt-2.5 p-3 rounded-2xl bg-white border border-[#b3e5fc] shadow-xs flex items-center gap-3">
-              <div className="shrink-0 p-1.5 rounded-xl bg-[#f4f9fd] border border-[#b3e5fc]/80 shadow-2xs">
-                <HolisticEmblem size={56} />
+            {/* Frosted White/Sky Emblem Card */}
+            <div className="p-2.5 rounded-2xl bg-white/85 backdrop-blur-md border border-[#b3e5fc] shadow-sm flex items-center gap-3">
+              <div className="shrink-0 p-1.5 rounded-xl bg-[#f0f9ff] border border-[#b3e5fc]/60 shadow-2xs">
+                <HolisticEmblem size={46} />
               </div>
               <div className="min-w-0">
-                <h3 className="text-xs sm:text-sm font-bold text-[#01579b] leading-tight font-sans">
+                <h3 className="text-[13px] font-bold text-[#01579b] leading-tight font-sans">
                   Mente e Corpo in Equilibrio
                 </h3>
-                <p className="text-[11px] text-[#0277bd] font-semibold mt-0.5">
+                <p className="text-xs text-[#0277bd] font-semibold mt-0.5">
                   Approccio integrato alla salute
                 </p>
-                <p className="text-[10px] text-slate-500 mt-0.5 line-clamp-1">
-                  Discipline sanitarie e benessere psicofisico
-                </p>
-              </div>
-            </div>
-          </div>
-
-          {/* ========================================================= */}
-          {/* DESKTOP HERO VIEW (hidden lg:grid) - The Approved Layout  */}
-          {/* ========================================================= */}
-          <div className="hidden lg:grid grid-cols-12 gap-8 xl:gap-12 items-center">
-            
-            {/* Left Column: Presentation & CTAs */}
-            <div className="col-span-6 space-y-6">
-              
-              {/* Pill Location Kicker */}
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#b3e5fc]/45 border border-[#039be5]/30 text-xs font-semibold tracking-wider uppercase text-[#01579b]">
-                <MapPin className="w-3.5 h-3.5 text-[#039be5]" aria-hidden="true" />
-                <span>Bollate (Milano) · Via Madonnina 17</span>
-              </div>
-
-              {/* Main Headline */}
-              <h1 className="text-4xl lg:text-5xl xl:text-6xl font-normal text-[#01579b] tracking-tight leading-[1.15] text-balance font-heading">
-                Studio <span className="font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#01579b] via-[#0277bd] to-[#039be5] font-brand tracking-wide inline-flex items-baseline lining-nums"><span className="inline-block">4</span><span className="inline-block">M</span></span>
-              </h1>
-
-              {/* Payoff */}
-              <p className="text-xl lg:text-2xl text-[#0277bd] font-serif italic tracking-tight font-medium">
-                “Dove mente e corpo ritrovano equilibrio”
-              </p>
-
-              {/* Verified Editorial Copy */}
-              <p className="text-base text-slate-600 leading-relaxed">
-                Presso lo studio professionale Studio 4M trovi professionisti che operano in diversi ambiti della salute e del benessere. Scopri i servizi disponibili e le competenze dei professionisti presenti nella sede di Bollate.
-              </p>
-
-              {/* Action Buttons: 2 Distinct CTAs */}
-              <div className="flex flex-wrap items-center gap-3.5 pt-2">
-                <a
-                  href="#professionisti"
-                  onClick={(e) => scrollToSection(e, 'professionisti')}
-                  className="inline-flex items-center gap-2 px-6 py-3.5 text-sm font-semibold text-white bg-gradient-to-r from-[#01579b] to-[#0277bd] hover:from-[#0277bd] hover:to-[#039be5] active:scale-[0.99] rounded-xl transition-all shadow-md shadow-[#0277bd]/25 hover:shadow-lg hover:shadow-[#039be5]/30 focus-ring whitespace-nowrap"
-                >
-                  <span>Scopri i professionisti</span>
-                  <ArrowRight className="w-4 h-4 text-[#b3e5fc]" aria-hidden="true" />
-                </a>
-
-                <a
-                  href={STUDIO_CONFIG.googleMapsUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-5 py-3.5 text-sm font-semibold text-[#01579b] bg-white hover:bg-[#b3e5fc]/25 active:scale-[0.99] border-2 border-[#b3e5fc] hover:border-[#039be5] rounded-xl transition-all shadow-xs focus-ring whitespace-nowrap"
-                >
-                  <Navigation className="w-4 h-4 text-[#039be5]" aria-hidden="true" />
-                  <span>Come raggiungerci</span>
-                </a>
               </div>
             </div>
 
-            {/* Right Column: Visual Composition with Studio Showcase & Emblem Card */}
-            <div className="col-span-6 flex justify-end">
-              <div className="relative w-full max-w-lg xl:max-w-xl space-y-3.5">
-                
-                {/* Main Studio Showcase Card - Natural proportions, smooth hover zoom */}
-                <div className="relative rounded-2xl overflow-hidden shadow-lg bg-white group cursor-pointer">
-                  <img
-                    src="/images/studio/studiohome.webp"
-                    alt="Interni, ambulatori e spazi specialistici dello Studio Professionale 4M a Bollate (Milano)"
-                    className="w-full h-auto block transition-transform duration-700 ease-out group-hover:scale-105"
-                    loading="eager"
-                    fetchPriority="high"
-                  />
-                </div>
-
-                {/* Dedicated Authentic Holistic Emblem Card (Posizionata sotto la foto, logo ingrandito a 80px) */}
-                <div className="p-4 rounded-2xl bg-white/95 backdrop-blur-md border-2 border-[#b3e5fc] hover:border-[#039be5] shadow-md hover:shadow-lg transition-all flex items-center gap-4">
-                  <div className="shrink-0 p-2 rounded-2xl bg-[#f4f9fd] border border-[#b3e5fc]/80 shadow-2xs">
-                    <HolisticEmblem size={80} />
-                  </div>
-                  <div className="min-w-0">
-                    <h3 className="text-base font-bold text-[#01579b] leading-tight font-sans">
-                      Mente e Corpo in Equilibrio
-                    </h3>
-                    <p className="text-xs sm:text-sm text-[#0277bd] font-semibold mt-0.5">
-                      Approccio integrato alla salute
-                    </p>
-                    <p className="text-xs text-slate-600 mt-1 leading-relaxed">
-                      L'unione di discipline mediche, riabilitative e del benessere per prendersi cura della persona nella sua totalità.
-                    </p>
-                  </div>
-                </div>
-
+            {/* Quick-Jump Interactive Specialties Strip */}
+            <div>
+              <div className="flex items-center gap-1.5 overflow-x-auto pb-0.5 scrollbar-none">
+                {CATEGORIES_CONFIG.filter(c => c.id !== 'all').map((cat) => (
+                  <button
+                    key={cat.id}
+                    type="button"
+                    onClick={() => handleHeroCategoryClick(cat.id)}
+                    className="px-2.5 py-1 rounded-lg bg-white hover:bg-[#b3e5fc]/30 border border-[#b3e5fc] text-[10px] font-semibold text-[#01579b] whitespace-nowrap shrink-0 transition-colors shadow-2xs"
+                  >
+                    {cat.label}
+                  </button>
+                ))}
               </div>
             </div>
 
           </div>
         </div>
-      </section>
 
-      {/* Wave transition */}
-      <WaveDivider position="bottom" fillColor="#FFFFFF" accentColor="#039be5" height={42} className="bg-transparent" />
+        {/* ========================================================= */}
+        {/* DESKTOP FULL-SCREEN HERO VIEW (hidden lg:flex)            */}
+        {/* ========================================================= */}
+        <div className="hidden lg:flex relative min-h-[calc(100vh-4.5rem)] flex-col justify-between bg-gradient-to-br from-[#e0f2fe]/90 via-[#f0f9ff] to-white">
+          
+          {/* Full-Bleed Background Photograph: natural wide aspect ratio shifted right so the orange wall and logo shine */}
+          <div className="absolute inset-0 z-0 overflow-hidden bg-gradient-to-br from-[#e0f2fe] via-[#f0f9ff] to-[#e0f2fe]">
+            <img
+              src="/images/studio/studiohome.webp"
+              alt="Interni, ambulatori e spazi specialistici dello Studio Professionale 4M a Bollate (Milano)"
+              className="w-full h-full object-contain lg:object-right"
+              loading="eager"
+              fetchPriority="high"
+            />
+            
+            {/* Luminous Light-Blue Gradient Veil: confined solely to the left text zone, leaving the right side (orange wall & logo) 100% crisp and clear */}
+            <div className="absolute inset-0 bg-gradient-to-r from-[#e0f2fe] via-[#e0f2fe]/85 via-32% to-transparent to-55% pointer-events-none" />
+            
+            {/* Top & bottom soft atmospheric edge blend — transparent on the right to keep the orange wall bright */}
+            <div className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#f0f9ff]/90 via-[#f0f9ff]/30 to-transparent pointer-events-none" />
+            <div className="absolute inset-x-0 top-0 h-16 bg-gradient-to-b from-[#e0f2fe]/40 to-transparent pointer-events-none" />
+
+            {/* Subtle ambient light-cyan radial glow on the bottom left */}
+            <div className="absolute -bottom-24 -left-24 w-[32rem] h-[32rem] rounded-full bg-[#039be5]/10 blur-3xl pointer-events-none" />
+          </div>
+
+          {/* Main Desktop Content Stage */}
+          <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 pt-8 xl:pt-10 pb-6 w-full flex-1 flex flex-col justify-between">
+            
+            {/* Upper/Center Grid */}
+            <div className="grid grid-cols-12 gap-8 items-center my-auto py-3">
+              
+              {/* Left Column: Editorial Presentation over the Soft Light-Azure Fade */}
+              <div className="col-span-7 xl:col-span-6 space-y-4">
+                
+                {/* Frosted Light Location Badge */}
+                <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/80 backdrop-blur-xl border border-[#b3e5fc] text-[11px] font-semibold tracking-wide text-[#01579b] shadow-2xs">
+                  <MapPin className="w-3 h-3 text-[#039be5]" aria-hidden="true" />
+                  <span>Bollate (Milano) · Via Madonnina 17</span>
+                </div>
+
+                {/* Monumental Display Headline */}
+                <div className="space-y-1.5">
+                  <span className="block text-xs font-bold uppercase tracking-[0.25em] text-[#0277bd]">
+                    Studio Professionale Multidisciplinare
+                  </span>
+                  <h1 className="text-5xl xl:text-7xl font-normal text-[#01579b] tracking-tight leading-[1.06] font-heading drop-shadow-xs">
+                    Studio{' '}
+                    <span className="font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#01579b] via-[#0277bd] to-[#039be5] font-brand tracking-wide inline-flex items-baseline lining-nums">
+                      <span>4</span><span>M</span>
+                    </span>
+                  </h1>
+                </div>
+
+                {/* Poetic Payoff with Accent Line */}
+                <div className="flex items-center gap-4">
+                  <div className="w-10 h-[2px] bg-gradient-to-r from-[#039be5] to-transparent rounded-full" />
+                  <p className="text-2xl xl:text-3xl text-[#0277bd] font-serif italic tracking-tight font-medium">
+                    “Dove mente e corpo ritrovano equilibrio”
+                  </p>
+                </div>
+
+                {/* Editorial Lead Presentation - Signature Frosted Glass Card */}
+                <div className="max-w-xl p-3.5 xl:p-4 rounded-2xl bg-white/75 backdrop-blur-md border border-[#b3e5fc]/80 shadow-xs">
+                  <p className="text-[14px] xl:text-[15px] text-slate-700 leading-relaxed font-normal">
+                    Presso lo <strong className="font-semibold text-[#01579b]">Studio Professionale 4M a Bollate</strong> trovi specialisti che operano in diversi ambiti della <span className="font-semibold text-[#0277bd]">salute</span>, della <span className="font-semibold text-[#0277bd]">riabilitazione</span> e del <span className="font-semibold text-[#0277bd]">benessere psicofisico</span>, in un ambiente moderno, riservato e facilmente accessibile.
+                  </p>
+                </div>
+
+                {/* High-Impact Action Buttons: first row main actions, second row location button */}
+                <div className="space-y-3 pt-1">
+                  <div className="flex flex-wrap items-stretch gap-3">
+                    <a
+                      href="#professionisti"
+                      onClick={(e) => scrollToSection(e, 'professionisti')}
+                      className="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 text-sm font-bold text-white bg-gradient-to-r from-[#01579b] to-[#0277bd] hover:from-[#0277bd] hover:to-[#039be5] active:scale-[0.99] rounded-xl transition-all shadow-md shadow-[#0277bd]/25 hover:shadow-lg hover:shadow-[#039be5]/30 focus-ring whitespace-nowrap group/btn"
+                    >
+                      <span>Scopri i Professionisti</span>
+                      <ArrowRight className="w-4 h-4 text-[#b3e5fc] group-hover/btn:translate-x-1 transition-transform" aria-hidden="true" />
+                    </a>
+
+                    <a
+                      href="#servizi"
+                      onClick={(e) => scrollToSection(e, 'servizi')}
+                      className="inline-flex items-center justify-center gap-2 px-5 py-3.5 text-sm font-semibold text-[#01579b] bg-white/95 hover:bg-white backdrop-blur-xl active:scale-[0.99] border border-[#b3e5fc] hover:border-[#0277bd] rounded-xl transition-all shadow-xs focus-ring whitespace-nowrap"
+                    >
+                      <span>Esplora i Servizi</span>
+                    </a>
+                  </div>
+
+                  <div>
+                    <a
+                      href={STUDIO_CONFIG.googleMapsUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center justify-center gap-2 px-5 py-3 text-sm font-bold text-white bg-gradient-to-r from-[#0284c7] to-[#039be5] hover:from-[#039be5] hover:to-[#0284c7] active:scale-[0.99] border border-[#38bdf8]/40 rounded-xl transition-all shadow-md shadow-[#0284c7]/25 hover:shadow-lg hover:shadow-[#039be5]/35 focus-ring whitespace-nowrap"
+                    >
+                      <Navigation className="w-4 h-4 text-white" aria-hidden="true" />
+                      <span>Come Raggiungerci</span>
+                    </a>
+                  </div>
+                </div>
+
+              </div>
+
+              {/* Right Column: Empty to allow the studio room photograph to shine completely */}
+              <div className="col-span-5 xl:col-span-6" />
+
+            </div>
+
+            {/* Bottom Floating Glassmorphic Console: Light-Blue/White Theme */}
+            <div className="mt-4 rounded-2xl bg-white/85 backdrop-blur-2xl border border-[#b3e5fc] p-3 xl:p-3.5 shadow-xl shadow-[#0284c7]/10 flex items-center justify-between gap-4">
+              
+              {/* Left: Holistic Emblem & Identity */}
+              <div className="flex items-center gap-3 shrink-0 pr-4 border-r border-[#b3e5fc]/70">
+                <div className="shrink-0 p-1.5 rounded-xl bg-[#f0f9ff] border border-[#b3e5fc]/60 shadow-xs">
+                  <HolisticEmblem size={52} />
+                </div>
+                <div>
+                  <h2 className="text-base font-bold text-[#01579b] leading-tight font-sans">
+                    Mente e Corpo in Equilibrio
+                  </h2>
+                  <p className="text-xs text-[#0277bd] font-semibold mt-1">
+                    Approccio integrato alla salute
+                  </p>
+                </div>
+              </div>
+
+              {/* Right: Interactive Quick-Select Specialties */}
+              <div className="flex-1 min-w-0">
+                <div className="flex items-center justify-between mb-1.5">
+                  <span className="text-[10px] font-bold uppercase tracking-wider text-[#01579b]">
+                    Filtra subito per area specialistica:
+                  </span>
+                </div>
+                <div className="flex flex-wrap items-center gap-1.5">
+                  {CATEGORIES_CONFIG.filter(c => c.id !== 'all').map((cat) => (
+                    <button
+                      key={cat.id}
+                      type="button"
+                      onClick={() => handleHeroCategoryClick(cat.id)}
+                      className="px-2.5 py-1 rounded-lg bg-white hover:bg-gradient-to-r hover:from-[#01579b] hover:to-[#0277bd] text-[#01579b] hover:text-white border border-[#b3e5fc] hover:border-[#01579b] text-[11px] font-semibold transition-all duration-200 shadow-2xs hover:shadow-md active:scale-95 cursor-pointer"
+                    >
+                      {cat.label}
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+
+      </section>
 
       {/* 2. PANORAMICA DEI SERVIZI (I NOSTRI SERVIZI) */}
       <section id="servizi" className="py-10 sm:py-20 bg-white scroll-mt-20">

@@ -33,6 +33,7 @@ export const ProfessionalCard: React.FC<ProfessionalCardProps> = ({
                 className="w-14 h-14 sm:w-20 sm:h-20 lg:w-24 lg:h-24 rounded-full object-cover object-top ring-2 sm:ring-4 ring-[#b3e5fc] shadow-md group-hover:scale-105 transition-transform"
                 style={professional.photoPosition ? { objectPosition: professional.photoPosition } : undefined}
                 loading="lazy"
+                decoding="async"
               />
             ) : (
               <div className="w-14 h-14 sm:w-20 sm:h-20 lg:w-24 lg:h-24 rounded-full bg-gradient-to-tr from-[#01579b] via-[#0277bd] to-[#039be5] text-white font-serif font-bold text-sm sm:text-xl lg:text-2xl flex items-center justify-center ring-2 sm:ring-4 ring-[#b3e5fc] shadow-md group-hover:scale-105 transition-transform">
