@@ -497,7 +497,7 @@ export const PROFESSIONISTI: Professional[] = [
       academicMilestones: [
         'Laurea in Psicologia presso l’Università Cattolica del Sacro Cuore di Milano',
         'Iscrizione all’Albo degli Psicologi della Regione Lombardia n. 6149/2001',
-        'Specializzazione in Psicoterapia sistemico-relazionale presso la Scuola di Mara Selvini Palazzoli di Milano',
+        'Specializzazione in Psicoterapia sistemico-relazionale presso la Scuola Mara Selvini Palazzoli di Milano',
         'Qualifica di Terapeuta EMDR'
       ]
     },
