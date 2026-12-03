@@ -205,6 +205,7 @@ export const PROFESSIONISTI: Professional[] = [
       'Disturbi funzionali viscerali e cefalee muscolo-tensive',
       'Problematiche del sistema stomatognatico e patologie cranio-mandibolari (disturbi ATM, bruxismo, tensioni oro-facciali)',
       'Supporto osteopatico in gravidanza e nel post-partum',
+      'Osteopatia pediatrica',
       'Prevenzione e ottimizzazione della performance nello sportivo (leukotaping e taping anaelastico sportivo)'
     ],
     curriculumVitae: {
