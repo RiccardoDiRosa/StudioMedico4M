@@ -415,19 +415,19 @@ export const PROFESSIONISTI: Professional[] = [
     categoryLabel: 'Psicologia & Psicoterapia',
     phone: '329 1292230',
     photoUrl: '/images/barbarapalmieri.webp',
-    shortDescription: 'Psicologa Clinica e Psicoterapeuta psicodinamica con esperienza ventennale nella tutela dei minori, sostegno alla genitorialità e percorsi per adulti, adolescenti e bambini. Terapeuta EMDR.',
-    fullBio: 'La Dr.ssa Barbara Palmieri è Psicologa Clinica e Psicoterapeuta a orientamento psicodinamico, iscritta all’Albo degli Psicoterapeuti della Lombardia. Presso lo Studio Professionale 4M di Bollate svolge percorsi di sostegno psicologico e psicoterapia individuale rivolti ad adulti, adolescenti e bambini per affrontare momenti di vita critici e il disagio emotivo o relazionale. Vanta un’esperienza ventennale nei servizi pubblici di prevenzione e tutela dei minori, nella consultazione psicopedagogica, nelle valutazioni psicodiagnostiche in età evolutiva e nella conduzione di gruppi di sostegno alla genitorialità. È inoltre Terapeuta formata in EMDR (I e II livello) per l’intervento sul trauma.',
+    shortDescription: 'Psicologa Clinica e Psicoterapeuta psicodinamica con esperienza ventennale in tutela dei minori, consultori familiari, età evolutiva, sostegno alla genitorialità e psicoterapia per adulti, adolescenti e bambini. Terapeuta EMDR.',
+    fullBio: 'La Dr.ssa Barbara Palmieri è Psicologa Clinica e Psicoterapeuta a orientamento psicodinamico, iscritta all’Albo degli Psicoterapeuti della Lombardia. Presso lo Studio Professionale 4M di Bollate svolge percorsi di sostegno psicologico e psicoterapia individuale rivolti ad adulti, adolescenti e bambini per comprendere le dinamiche del malessere nei momenti critici delle diverse fasi di vita. Vanta inoltre un’esperienza ventennale nei consultori familiari e nei servizi specialistici di prevenzione, tutela, diagnosi e cura dell’età evolutiva, occupandosi di valutazioni psicodiagnostiche e delle competenze genitoriali, sostegno alla genitorialità, consultazione psicopedagogica (fascia 0–3 anni) e conduzione di gruppi (massaggio infantile, gruppi di parola e percorsi PIPPI). È inoltre Terapeuta formata in EMDR (I e II livello) per il trattamento dei traumi.',
     bioParagraphs: [
       'La Dr.ssa Barbara Palmieri è Psicologa Clinica e Psicoterapeuta a orientamento psicodinamico e riceve su appuntamento presso lo Studio Professionale 4M di Bollate.',
-      'In studio privato offre percorsi clinici di sostegno psicologico e psicoterapia individuale rivolti ad adulti, adolescenti e bambini, accompagnando la persona nelle diverse fasi di vita e nei momenti di crisi o disagio emotivo e relazionale.',
-      'Accanto all’attività clinica privata, vanta un’esperienza ventennale nei servizi pubblici di prevenzione e tutela dei minori e nei consultori familiari, occupandosi di sostegno alla genitorialità, consultazione psicopedagogica, valutazioni psicodiagnostiche in età evolutiva e conduzione di gruppi (parent training, gruppi di parola e percorsi all’interno del programma istituzionale PIPPI).',
+      'In studio privato offre percorsi clinici di sostegno psicologico e psicoterapia individuale rivolti ad adulti, adolescenti e bambini. Il percorso di psicoterapia è finalizzato a comprendere le dinamiche del malessere ed essere accompagnati durante i momenti critici delle diverse fasi di vita.',
+      'Oltre ad aver lavorato nei consultori familiari e nei servizi specialistici di prevenzione, tutela, diagnosi e cura dell’età evolutiva, vanta un’esperienza ventennale nel sostegno alla genitorialità, nella consultazione psicopedagogica nella fascia 0–3 anni, nelle valutazioni psicodiagnostiche e delle competenze genitoriali, nonché nella conduzione di gruppi (gruppi di massaggio infantile, gruppi di parola e percorsi all’interno del programma istituzionale PIPPI).',
       'È inoltre Terapeuta formata nell’approccio EMDR (I e II livello) per l’elaborazione e il trattamento dei traumi.'
     ],
     services: [
       'Sostegno psicologico e psicoterapia individuale per adulti, adolescenti e bambini',
-      'Sostegno alla genitorialità e consultazione psicopedagogica (fascia 0–18 anni)',
+      'Sostegno alla genitorialità e consultazione psicopedagogica (fascia 0–3 anni)',
       'Osservazioni cliniche e valutazioni psicodiagnostiche nell’età evolutiva e nelle competenze genitoriali',
-      'Conduzione di gruppi di sostegno, parent training, gruppi di parola e percorsi PIPPI',
+      'Conduzione di gruppi di massaggio infantile, gruppi di sostegno, gruppi di parola e percorsi PIPPI',
       'Psicoterapia e intervento sul trauma con approccio EMDR'
     ],
     curriculumVitae: {
