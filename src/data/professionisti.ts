@@ -403,6 +403,7 @@ export const PROFESSIONISTI: Professional[] = [
   },
 
   // 8. Dr.ssa Barbara Palmieri
+  // 8. Dr.ssa Barbara Palmieri
   {
     id: 'prof-08-psicologia-palmieri',
     slug: 'barbara-palmieri',
@@ -415,39 +416,39 @@ export const PROFESSIONISTI: Professional[] = [
     categoryLabel: 'Psicologia & Psicoterapia',
     phone: '329 1292230',
     photoUrl: '/images/barbarapalmieri.webp',
-    shortDescription: 'Psicologa Clinica e Psicoterapeuta psicodinamica con esperienza ventennale in tutela dei minori, consultori familiari, età evolutiva, sostegno alla genitorialità e psicoterapia per adulti, adolescenti e bambini. Terapeuta EMDR.',
-    fullBio: 'La Dr.ssa Barbara Palmieri è Psicologa Clinica e Psicoterapeuta a orientamento psicodinamico, iscritta all’Albo degli Psicoterapeuti della Lombardia. Presso lo Studio Professionale 4M di Bollate svolge percorsi di sostegno psicologico e psicoterapia individuale rivolti ad adulti, adolescenti e bambini per comprendere le dinamiche del malessere nei momenti critici delle diverse fasi di vita. Vanta inoltre un’esperienza ventennale nei consultori familiari e nei servizi specialistici di prevenzione, tutela, diagnosi e cura dell’età evolutiva, occupandosi di valutazioni psicodiagnostiche e delle competenze genitoriali, sostegno alla genitorialità, consultazione psicopedagogica (fascia 0–3 anni) e conduzione di gruppi (massaggio infantile, gruppi di parola e percorsi PIPPI). È inoltre Terapeuta formata in EMDR (I e II livello) per il trattamento dei traumi.',
+    shortDescription: 'Psicologa Clinica e Psicoterapeuta psicodinamica con esperienza ventennale nei servizi pubblici per l’aiuto e la prevenzione del disagio dei minori e delle loro famiglie, sostegno alla genitorialità e percorsi per adulti, adolescenti e bambini. Terapeuta EMDR.',
+    fullBio: 'La Dr.ssa Barbara Palmieri è Psicologa Clinica e Psicoterapeuta a orientamento psicodinamico, iscritta all’Albo degli Psicologi della Regione Lombardia (n. 5443/2000). Presso lo Studio Professionale 4M di Bollate svolge percorsi di sostegno psicologico e psicoterapia individuale rivolti ad adulti, adolescenti e bambini per affrontare momenti di vita critici e il disagio emotivo o relazionale. Vanta un’esperienza ventennale di lavoro nei servizi pubblici per l’aiuto e la prevenzione del disagio dei minori e delle loro famiglie, oltre ad aver lavorato nei consultori familiari e nel servizio specialistico della diagnosi e cura dell’età evolutiva, occupandosi di valutazioni e sostegno alla genitorialità, consultazione psicopedagogica nella fascia 0–3 anni, valutazioni psicodiagnostiche in età evolutiva e conduzione di gruppi (massaggio infantile, gruppi di parola e percorsi PIPPI). È inoltre Terapeuta formata in EMDR per l’intervento sul trauma.',
     bioParagraphs: [
       'La Dr.ssa Barbara Palmieri è Psicologa Clinica e Psicoterapeuta a orientamento psicodinamico e riceve su appuntamento presso lo Studio Professionale 4M di Bollate.',
       'In studio privato offre percorsi clinici di sostegno psicologico e psicoterapia individuale rivolti ad adulti, adolescenti e bambini. Il percorso di psicoterapia è finalizzato a comprendere le dinamiche del malessere ed essere accompagnati durante i momenti critici delle diverse fasi di vita.',
-      'Oltre ad aver lavorato nei consultori familiari e nei servizi specialistici di prevenzione, tutela, diagnosi e cura dell’età evolutiva, vanta un’esperienza ventennale nel sostegno alla genitorialità, nella consultazione psicopedagogica nella fascia 0–3 anni, nelle valutazioni psicodiagnostiche e delle competenze genitoriali, nonché nella conduzione di gruppi (gruppi di massaggio infantile, gruppi di parola e percorsi all’interno del programma istituzionale PIPPI).',
-      'È inoltre Terapeuta formata nell’approccio EMDR (I e II livello) per l’elaborazione e il trattamento dei traumi.'
+      'Accanto all’attività clinica privata, vanta un’esperienza ventennale di lavoro nei servizi pubblici per l’aiuto e la prevenzione del disagio dei minori e delle loro famiglie. Ha inoltre lavorato nei consultori familiari e nel servizio specialistico della diagnosi e cura dell’età evolutiva, occupandosi di valutazioni e sostegno alla genitorialità, consultazione psicopedagogica nella fascia 0–3 anni, valutazioni psicodiagnostiche in età evolutiva e conduzione di gruppi (gruppi di massaggio infantile, gruppi di parola e percorsi all’interno del programma istituzionale PIPPI).',
+      'È inoltre Terapeuta formata nell’approccio EMDR per l’elaborazione e il trattamento dei traumi.'
     ],
     services: [
       'Sostegno psicologico e psicoterapia individuale per adulti, adolescenti e bambini',
-      'Sostegno alla genitorialità e consultazione psicopedagogica (fascia 0–3 anni)',
-      'Osservazioni cliniche e valutazioni psicodiagnostiche nell’età evolutiva e nelle competenze genitoriali',
-      'Conduzione di gruppi di massaggio infantile, gruppi di sostegno, gruppi di parola e percorsi PIPPI',
+      'Sostegno alla genitorialità e consultazione psicopedagogica (fascia 0–18 anni)',
+      'Osservazioni cliniche e valutazioni psicodiagnostiche nell’età evolutiva',
       'Psicoterapia e intervento sul trauma con approccio EMDR'
     ],
     curriculumVitae: {
       experienceYears: 'Oltre 20 anni di esperienza nei servizi pubblici e in studio privato',
       experiences: [
         'Attività clinica e psicoterapeutica per adulti, adolescenti e bambini in studi privati e presso lo Studio Professionale 4M (Bollate)',
-        'Psicologa Clinica presso il Servizio Minori Prevenzione e Tutela dell’Azienda Speciale Consortile Comuni Insieme di Bollate (dal 2005)',
-        'Attività clinica ospedaliera e consultoriale presso l’Azienda Ospedaliera "G. Salvini" di Garbagnate Milanese (Servizio di Psicologia Clinica) e i Consultori Familiari ASL Milano 1 di Garbagnate Milanese e Rho'
+        'Attività clinica e psicoterapeutica presso i servizi dell’Azienda Ospedaliera "G. Salvini" (UONPIA, Consultori Familiari, Psicologia Clinica)',
+        'Esperienza ventennale di lavoro nei servizi pubblici per l’aiuto e la prevenzione del disagio dei minori e delle loro famiglie',
+        'Conduttrice di gruppi per minori e genitori a sostegno della genitorialità nella fascia 0–18 anni (programma PIPPI, gruppi di massaggio infantile e gruppi di parola)'
       ],
       subSpecializations: [
         'Psicologia clinica e psicoterapia psicodinamica',
-        'Tutela dei minori, consultazione psicopedagogica e sostegno alla genitorialità',
+        'Prevenzione del disagio dei minori, consultazione psicopedagogica e sostegno alla genitorialità',
         'Valutazione psicodiagnostica in età evolutiva e delle competenze genitoriali',
-        'Terapeuta EMDR (I e II livello)'
+        'Terapeuta EMDR'
       ],
       academicMilestones: [
         'Laurea in Psicologia (Indirizzo Clinico e di Comunità) presso l’Università degli Studi di Torino (1998)',
-        'Diploma di Specializzazione in Psicoterapia presso il Centro di Psicologia e Analisi Transazionale di Milano (2005)',
-        'Iscrizione all’Albo degli Psicoterapeuti della Lombardia (2006)',
-        'Terapeuta formata in EMDR (I e II livello) – CRSP / Associazione EMDR Italia (2019)'
+        'Iscrizione all’Albo degli Psicologi della Regione Lombardia n. 5443/2000',
+        'Specializzazione in Psicoterapia presso il Centro di Psicologia e Analisi Transazionale di Milano (2005)',
+        'Terapeuta formata in EMDR – CRSP / Associazione EMDR Italia (2019)'
       ]
     },
     consultationDays: 'Riceve su appuntamento',
