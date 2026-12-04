@@ -212,7 +212,6 @@ export const PROFESSIONISTI: Professional[] = [
       experienceYears: 'Attività clinica dal 2019',
       experiences: [
         'Osteopata D.O. presso Studio Professionale 4M – Bollate',
-        '2019 – Attuale: Osteopata D.O. presso Studio Castelli-Sacrato – Bollate',
         '2021 – Attuale: Osteopata D.O. presso FIT ACTIVE CISLAGO – Cislago',
         '2020 – 2024: Osteopata D.O. prima squadra (categoria promozione) G.S.D. AFFORESE CALCIO – Milano',
         '2014 – 2019: 1000 ore di tirocinio clinico pratico/osservazionale presso studi privati di docenti SOMA Istituto Osteopatia Milano e Clinica Comi – Milano'
