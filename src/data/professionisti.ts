@@ -426,17 +426,15 @@ export const PROFESSIONISTI: Professional[] = [
     ],
     services: [
       'Sostegno psicologico e psicoterapia individuale per adulti, adolescenti e bambini',
-      'Sostegno alla genitorialità e consultazione psicopedagogica (fascia 0–18 anni)',
-      'Osservazioni cliniche e valutazioni psicodiagnostiche nell’età evolutiva',
+      'Sostegno alla genitorialità',
       'Psicoterapia e intervento sul trauma con approccio EMDR'
     ],
     curriculumVitae: {
       experienceYears: 'Oltre 20 anni di esperienza nei servizi pubblici e in studio privato',
       experiences: [
         'Attività clinica e psicoterapeutica per adulti, adolescenti e bambini in studi privati e presso lo Studio Professionale 4M (Bollate)',
-        'Attività clinica e psicoterapeutica presso i servizi dell’Azienda Ospedaliera "G. Salvini" (UONPIA, Consultori Familiari, Psicologia Clinica)',
-        'Esperienza ventennale di lavoro nei servizi pubblici per l’aiuto e la prevenzione del disagio dei minori e delle loro famiglie',
-        'Conduttrice di gruppi per minori e genitori a sostegno della genitorialità nella fascia 0–18 anni (programma PIPPI, gruppi di massaggio infantile e gruppi di parola)'
+        'Attività clinica e psicoterapeutica presso i servizi dell’ azienda ospedaliera G.Salvini (Uonpia, consultori familiari, Psicologia Clinica)',
+        'psicologa clinica con esperienza ventennale di lavoro nei servizi pubblici per l’ aiuto e la prevenzione del disagio dei minori e delle loro famiglie'
       ],
       subSpecializations: [
         'Psicologia clinica e psicoterapia psicodinamica',
@@ -446,8 +444,8 @@ export const PROFESSIONISTI: Professional[] = [
       ],
       academicMilestones: [
         'Laurea in Psicologia (Indirizzo Clinico e di Comunità) presso l’Università degli Studi di Torino (1998)',
-        'Iscrizione all’Albo degli Psicologi della Regione Lombardia n. 5443/2000',
         'Specializzazione in Psicoterapia presso il Centro di Psicologia e Analisi Transazionale di Milano (2005)',
+        'Iscrizione all’Albo degli Psicologi della Regione Lombardia n. 5443/2000',
         'Terapeuta formata in EMDR – CRSP / Associazione EMDR Italia (2019)'
       ]
     },
