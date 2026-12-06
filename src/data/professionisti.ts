@@ -425,29 +425,27 @@ export const PROFESSIONISTI: Professional[] = [
     ],
     services: [
       'Sostegno psicologico e psicoterapia individuale per adulti, adolescenti e bambini',
-      'Sostegno alla genitorialità e consultazione psicopedagogica (fascia 0–3 anni)',
-      'Osservazioni cliniche e valutazioni psicodiagnostiche nell’età evolutiva e nelle competenze genitoriali',
-      'Conduzione di gruppi di massaggio infantile, gruppi di sostegno, gruppi di parola e percorsi PIPPI',
+      'Sostegno alla genitorialità',
       'Psicoterapia e intervento sul trauma con approccio EMDR'
     ],
     curriculumVitae: {
       experienceYears: 'Oltre 20 anni di esperienza nei servizi pubblici e in studio privato',
       experiences: [
         'Attività clinica e psicoterapeutica per adulti, adolescenti e bambini in studi privati e presso lo Studio Professionale 4M (Bollate)',
-        'Psicologa Clinica presso il Servizio Minori Prevenzione e Tutela dell’Azienda Speciale Consortile Comuni Insieme di Bollate (dal 2005)',
-        'Attività clinica ospedaliera e consultoriale presso l’Azienda Ospedaliera "G. Salvini" di Garbagnate Milanese (Servizio di Psicologia Clinica) e i Consultori Familiari ASL Milano 1 di Garbagnate Milanese e Rho'
+        'Attività clinica e psicoterapeutica presso i servizi dell’ azienda ospedaliera G.Salvini (Uonpia, consultori familiari, Psicologia Clinica)',
+        'psicologa clinica con esperienza ventennale di lavoro nei servizi pubblici per l’ aiuto e la prevenzione del disagio dei minori e delle loro famiglie'
       ],
       subSpecializations: [
         'Psicologia clinica e psicoterapia psicodinamica',
         'Tutela dei minori, consultazione psicopedagogica e sostegno alla genitorialità',
         'Valutazione psicodiagnostica in età evolutiva e delle competenze genitoriali',
-        'Terapeuta EMDR (I e II livello)'
+        'Terapeuta EMDR'
       ],
       academicMilestones: [
         'Laurea in Psicologia (Indirizzo Clinico e di Comunità) presso l’Università degli Studi di Torino (1998)',
-        'Diploma di Specializzazione in Psicoterapia presso il Centro di Psicologia e Analisi Transazionale di Milano (2005)',
-        'Iscrizione all’Albo degli Psicoterapeuti della Lombardia (2006)',
-        'Terapeuta formata in EMDR (I e II livello) – CRSP / Associazione EMDR Italia (2019)'
+        'Specializzazione in Psicoterapia presso il Centro di Psicologia e Analisi Transazionale di Milano (2005)',
+        'Iscrizione all’Albo degli Psicologi della Regione Lombardia n. 5443/2000',
+        'Terapeuta formata in EMDR – CRSP / Associazione EMDR Italia (2019)'
       ]
     },
     consultationDays: 'Riceve su appuntamento',
