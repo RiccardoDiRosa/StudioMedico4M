@@ -139,6 +139,8 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProfessi
           <div className="relative w-full aspect-[16/10] sm:aspect-[16/9] max-h-[380px] overflow-hidden shrink-0">
             <img
               src="/images/studio/studiohome.webp"
+              srcSet="/images/studio/studiohome-768.webp 768w, /images/studio/studiohome-1024.webp 1024w, /images/studio/studiohome.webp 1600w"
+              sizes="100vw"
               alt="Interni, ambulatori e spazi specialistici dello Studio Professionale 4M a Bollate (Milano)"
               className="w-full h-full object-cover object-[60%_center]"
               loading="eager"
@@ -246,6 +248,8 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onSelectProfessi
           <div className="absolute inset-0 z-0 overflow-hidden bg-gradient-to-br from-[#e0f2fe] via-[#f0f9ff] to-[#e0f2fe]">
             <img
               src="/images/studio/studiohome.webp"
+              srcSet="/images/studio/studiohome-768.webp 768w, /images/studio/studiohome-1024.webp 1024w, /images/studio/studiohome.webp 1600w"
+              sizes="100vw"
               alt="Interni, ambulatori e spazi specialistici dello Studio Professionale 4M a Bollate (Milano)"
               className="w-full h-full object-contain lg:object-right"
               loading="eager"

@@ -39,6 +39,7 @@ export const PROFESSIONISTI: Professional[] = [
     ],
     topDoctorsUrl: 'https://www.topdoctors.it/dottor/michele-roberto-miranda/',
     photoUrl: '/images/michele.webp',
+    photoThumbnailUrl: '/images/thumbnails/michele.webp',
     curriculumVitae: {
       experienceYears: '29 anni di specializzazione',
       experiences: [
@@ -85,6 +86,7 @@ export const PROFESSIONISTI: Professional[] = [
     categoryLabel: 'Agopuntura',
     phone: '335 1270226',
     photoUrl: '/images/enricolovati.webp',
+    photoThumbnailUrl: '/images/thumbnails/enricolovati.webp',
     shortDescription: 'Medico Chirurgo laureato presso l’Università degli Studi di Milano nel 1982, già medico di medicina generale SSN fino al 2024. Diplomato in Agopuntura presso la scuola SOWEN di Milano.',
     fullBio: 'Il Dott. Enrico Lovati è Medico Chirurgo laureato in Medicina e Chirurgia presso l’Università degli Studi di Milano il 12 marzo 1982. Dal 1982 al 2020 ha esercitato la specialità di odontoiatria presso il proprio studio e, dal 1987 al 2024, ha svolto la professione di Medico di Medicina Generale convenzionato con il Servizio Sanitario Nazionale (SSN). Dal 2022 ad oggi ha affiancato la specialità di Agopuntura, avendo conseguito il diploma presso la scuola SOWEN di Milano. Presso lo Studio Professionale 4M a Bollate applica le pratiche antiche e olistiche dell’agopuntura cinese: lo scopo dell’agopuntura è ristabilire lo stato di salute e di benessere del paziente mediante l’inserimento di sottili aghi in specifici punti del corpo lungo l’asse dei meridiani. Per la medicina cinese lo stato di malattia è causato da una cattiva circolazione dell’energia e del sangue, con conseguente accumulo o carenza energetica tra le parti del corpo; l’agopuntura ripristina l’equilibrio energetico dell’individuo e stimola o potenzia le difese dell’organismo, migliorando la sintomatologia avvertita dal paziente. Trova applicazione in numerose condizioni acute e croniche con programmi di cura personalizzati, tra cui patologie muscolo-tendinee, lesioni, mal di schiena, dolore cronico, emicrania, patologie psichiche come ansia, stress, depressione, insonnia e dipendenze, oltre a patologie organiche quali problemi digestivi, allergie, sindrome premestruale, sintomi della menopausa e infertilità.',
     bioParagraphs: [
@@ -139,6 +141,7 @@ export const PROFESSIONISTI: Professional[] = [
     categoryLabel: 'Nutrizione',
     phone: '351 9417635',
     photoUrl: '/images/parmigiani.webp',
+    photoThumbnailUrl: '/images/thumbnails/parmigiani.webp',
     photoPosition: '50% 68%',
     shortDescription: 'Laureato in Scienze Biologiche con specializzazione in Nutrizione. Lavora da marzo 2026 presso il reparto di disturbi alimentari all’Ospedale Niguarda ed è coinvolto nella gestione degli atleti della F.C. Inter.',
     fullBio: 'Il Dott. Roberto Parmigiani è laureato in Scienze Biologiche con specializzazione in Nutrizione. Dopo aver maturato svariate esperienze professionali nel proprio ambito, è approdato presso il reparto di disturbi alimentari all’Ospedale Niguarda di Milano, dove lavora da marzo del 2026. Parallelamente, nell’ambito delle sue varie attività professionali, è coinvolto anche nella gestione degli atleti della F.C. Inter. Presso lo Studio Professionale 4M a Bollate mette a disposizione il proprio percorso formativo e l’esperienza maturata sia in ambito ospedaliero nei disturbi alimentari sia nel contesto sportivo con atleti professionisti.',
@@ -190,6 +193,7 @@ export const PROFESSIONISTI: Professional[] = [
     mioDottoreUrl: 'https://www.miodottore.it/profilo/mirko-sacrato',
     googleMapsUrl: 'https://www.google.com/maps/place/OSTEOPATA+D.O+mROI+%7C+Mirko+Sacrato/@45.5403931,9.1048564,17z/data=!3m1!4b1!4m6!3m5!1s0x4786bfbddf81620b:0x96e167dced08c3d7!8m2!3d45.5403931!4d9.1074313!16s%2Fg%2F11xych0kf2?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D',
     photoUrl: '/images/mirkos.webp',
+    photoThumbnailUrl: '/images/thumbnails/mirkos.webp',
     shortDescription: 'Osteopata D.O. m.ROI (Tessera n° 5711) con formazione SOMA Milano. Trattamento manuale muscolo-scheletrico, viscerale, cranio-sacrale e stomatognatico.',
     fullBio: 'Mirko Sacrato è Osteopata D.O. m.ROI, membro del Registro degli Osteopati d’Italia (Tessera n° 5711), formatosi presso SOMA Istituto Osteopatia Milano con competenze specialistiche nella valutazione e nel trattamento manuale dei disturbi del sistema muscolo-scheletrico, viscerale, cranio-sacrale e stomatognatico. Il suo approccio si fonda sui principi dell’osteopatia classica e sulle più aggiornate evidenze scientifiche, con l’obiettivo di favorire i processi di autoregolazione e recupero funzionale del corpo, ricercando la causa del sintomo e considerando il corpo come un’unica unità. Attraverso un’analisi clinica approfondita e l’impiego di tecniche manuali specifiche, elabora piani di trattamento individualizzati per adulti e bambini.',
     bioParagraphs: [
@@ -251,6 +255,7 @@ export const PROFESSIONISTI: Professional[] = [
     phone: '329 8193901',
     mioDottoreUrl: 'https://www.miodottore.it/profilo/davide-maria-condoleo',
     photoUrl: '/images/davidemaria.webp',
+    photoThumbnailUrl: '/images/thumbnails/davidemaria.webp',
     shortDescription: 'Fisioterapista perfezionato in Osteopatia, formato in Neuro Osteopatia® e Riflessologia Olografica® presso l’accademia Aifromm di Bergamo. Riabilitazione e traumatologia sportiva.',
     fullBio: 'Il Dott. Davide Maria Condoleo è Fisioterapista perfezionato in Osteopatia, formato in Neuro Osteopatia® e Riflessologia Olografica® presso l’accademia Aifromm di Bergamo. Promuove un’idea di salute legata alla cura e al benessere globale della persona, secondo una visione di integrazione terapeutica, collaborando con vari specialisti tra cui ortopedici, gnatologi e psicologi per una gestione dei pazienti a 360°. Ha lavorato presso vari ambulatori e centri medici di Milano e dell’Hinterland ed è specializzato nella gestione delle problematiche muscolo-scheletriche (lombalgie, cervicalgie, tendiniti, contratture e artrosi), delle problematiche neurologiche, nei trattamenti di riabilitazione post-chirurgica e nella traumatologia sportiva, ambito in cui ha maturato esperienza anche nel calcio femminile di Serie B e C. L’obiettivo del suo lavoro è riabilitare il paziente ed educarlo attraverso fisioterapia, fisiokinesiterapia, esercizio terapeutico e ginnastica posturale per favorire una miglior qualità della vita.',
     bioParagraphs: [
@@ -306,6 +311,7 @@ export const PROFESSIONISTI: Professional[] = [
     email: 'orthoticsmilano@gmail.com',
     websiteUrl: 'https://www.orthoticsmilano.com',
     photoUrl: '/images/stefanorizzi.webp',
+    photoThumbnailUrl: '/images/thumbnails/stefanorizzi.webp',
     shortDescription: 'Tecnico Ortopedico abilitato dal Ministero della Salute. Specializzato in esame baropodometrico statico, dinamico e stabilometrico e realizzazione di plantari ortopedici su misura.',
     fullBio: 'Il Dott. Stefano Rizzi è Tecnico Ortopedico abilitato dal Ministero della Salute, laureato in Tecniche Ortopediche presso la Facoltà di Medicina e Chirurgia. Presso lo Studio Professionale 4M a Bollate si occupa dello studio del piede, della valutazione della postura del corpo e della progettazione e realizzazione di plantari ortopedici su misura, previa prescrizione medica. Attraverso una corretta valutazione con pedana baropodometrica statica, dinamica e stabilometrica, rileva le impronte baropodometriche per identificare la migliore ortesi adatta alla fisionomia del piede, quantificare gli effetti del progetto riabilitativo e adottare le misure utili a prevenire, compensare e correggere atteggiamenti posturali, biomeccanici e patologici, combattere i dolori ai piedi e migliorare le prestazioni sportive. Realizza plantari su misura indicati per piede piatto, piede cavo, alluce valgo, metatarsalgia, neuroma di Morton, fascite plantare, tallodinia e instabilità.',
     bioParagraphs: [
@@ -361,6 +367,7 @@ export const PROFESSIONISTI: Professional[] = [
     email: 'info@elisacorsinaturopata.it',
     websiteUrl: 'https://www.elisacorsinaturopata.it',
     photoUrl: '/images/elisacorsi.webp',
+    photoThumbnailUrl: '/images/thumbnails/elisacorsi.webp',
     shortDescription: 'Naturopata e riflessologa plantare diplomata SIMO Milano (percorso di 5 anni). Trattamenti secondo la medicina tradizionale cinese: colloquio naturopatico, fiori di Bach, riflessologia plantare e test intolleranze.',
     fullBio: 'Mi chiamo Elisa Corsi, sono una naturopata e riflessologa plantare, diplomata presso la scuola SIMO “Scuola italiana di medicina olistica” dopo 5 anni di formazione. Mi occupo del benessere psicofisico della persona di tutte le fasce d’età, seguendo la medicina tradizionale cinese. I trattamenti da me offerti sono: colloquio naturopatico, in cui consiglio integratori naturali e fiori di Bach; trattamento di riflessologia plantare, ovvero la digitopressione dei piedi per ristabilire l’equilibrio all’interno dell’organismo. Dopo una laurea in comunicazione ho scelto di dedicarmi a ciò che sentivo davvero mio: aiutare le persone a ritrovare equilibrio e benessere, intraprendendo il percorso di 5 anni alla scuola SIMO di Milano con specializzazione in Nutrizione Vitale e diventando riflessologa certificata dal 2020. Pongo al centro dell’indagine l’individuo nelle sue 3 dimensioni — fisico, psichico e animico — con una visione olistica volta ad agire sulle cause del sintomo attraverso l’ascolto empatico e rimedi naturali.',
     bioParagraphs: [
@@ -416,6 +423,7 @@ export const PROFESSIONISTI: Professional[] = [
     categoryLabel: 'Psicologia & Psicoterapia',
     phone: '329 1292230',
     photoUrl: '/images/barbarapalmieri.webp',
+    photoThumbnailUrl: '/images/thumbnails/barbarapalmieri.webp',
     shortDescription: 'Psicologa Clinica e Psicoterapeuta psicodinamica con esperienza ventennale nei servizi pubblici per l’aiuto e la prevenzione del disagio dei minori e delle loro famiglie, sostegno alla genitorialità e percorsi per adulti, adolescenti e bambini. Terapeuta EMDR.',
     fullBio: 'La Dr.ssa Barbara Palmieri è Psicologa Clinica e Psicoterapeuta a orientamento psicodinamico, iscritta all’Albo degli Psicologi della Regione Lombardia (n. 5443/2000). Presso lo Studio Professionale 4M di Bollate svolge percorsi di sostegno psicologico e psicoterapia individuale rivolti ad adulti, adolescenti e bambini per affrontare momenti di vita critici e il disagio emotivo o relazionale. Vanta un’esperienza ventennale di lavoro nei servizi pubblici per l’aiuto e la prevenzione del disagio dei minori e delle loro famiglie, oltre ad aver lavorato nei consultori familiari e nel servizio specialistico della diagnosi e cura dell’età evolutiva, occupandosi di valutazioni e sostegno alla genitorialità, consultazione psicopedagogica nella fascia 0–3 anni, valutazioni psicodiagnostiche in età evolutiva e conduzione di gruppi (massaggio infantile, gruppi di parola e percorsi PIPPI). È inoltre Terapeuta formata in EMDR per l’intervento sul trauma.',
     bioParagraphs: [
@@ -467,6 +475,7 @@ export const PROFESSIONISTI: Professional[] = [
     categoryLabel: 'Psicologia & Psicoterapia',
     phone: '371 4466123',
     photoUrl: '/images/paolascaturchio.webp',
+    photoThumbnailUrl: '/images/thumbnails/paolascaturchio.webp',
     shortDescription: 'Psicologa psicoterapeuta con formazione sistemico-relazionale. Specializzata nella terapia con coppie in crisi e famiglie, percorsi con adolescenti, giovani e adulti. Terapeuta EMDR.',
     fullBio: 'La Dr.ssa Paola Scaturchio è Psicologa e Psicoterapeuta con formazione sistemico-relazionale. È specializzata nella terapia con le coppie in crisi e con le famiglie che attraversano periodi di sofferenza, accompagnandole nella comprensione delle dinamiche relazionali. Si occupa inoltre di percorsi individuali di consultazione e psicoterapia rivolti ad adolescenti, giovani e adulti. Ha maturato un’esperienza ventennale di lavoro nei servizi pubblici dedicati all’aiuto ai minori e alle famiglie in difficoltà ed è Terapeuta EMDR.',
     bioParagraphs: [
@@ -520,6 +529,7 @@ export const PROFESSIONISTI: Professional[] = [
     categoryLabel: 'Psicologia & Psicoterapia',
     email: 'maristellasantaguida@yahoo.it',
     photoUrl: '/images/mariastellaSantaguida2.webp',
+    photoThumbnailUrl: '/images/thumbnails/mariastellaSantaguida2.webp',
     shortDescription: 'Psicologa dell’età evolutiva e psicoterapeuta sistemico-relazionale con esperienza ventennale. Percorsi di terapia individuale, di coppia e familiare per bambini, adulti, sostegno genitoriale e CTP.',
     fullBio: 'La Dr.ssa Maristella Santaguida è psicologa dell’età evolutiva e psicoterapeuta sistemico-relazionale con esperienza ventennale nell’ambito della psicologia clinica, della tutela dei minori e del lavoro con le famiglie. Si occupa di bambini, adulti, coppie e famiglie, offrendo uno spazio accogliente e senza giudizio per comprendere le proprie emozioni, affrontare difficoltà che possono generare ansia, frustrazione o tristezza e riscoprire le risorse necessarie a ritrovare il proprio equilibrio. La sua esperienza, maturata anche nei servizi pubblici che si occupano di minori e famiglie interessati da provvedimenti giudiziali, nella valutazione delle capacità genitoriali e come Consulente Tecnico di Parte (CTP), le ha insegnato l’importanza di guardare ogni persona nella complessità della sua storia e dei legami attraverso un ascolto empatico e attento. Intende la terapia come un percorso condiviso nel rispetto dei tempi e della storia di ciascuno, intervenendo su difficoltà relazionali, emotive ed evolutive, sostegno genitoriale, disturbi d’ansia, traumi, dipendenza affettiva, separazioni conflittuali e sintomi psicosomatici attraverso percorsi di terapia individuale, di coppia e familiare.',
     bioParagraphs: [
@@ -595,6 +605,7 @@ export const PROFESSIONISTI: Professional[] = [
     mioDottoreUrl: 'https://www.miodottore.it/z/j9Logc',
     websiteUrl: 'https://psicologabeatricescutieri.it',
     photoUrl: '/images/beatricescutieri.webp',
+    photoThumbnailUrl: '/images/thumbnails/beatricescutieri.webp',
     shortDescription: 'Psicologa iscritta all’Albo della Regione Lombardia, in formazione psicoterapeutica a orientamento psicoanalitico lacaniano. Colloqui individuali, di coppia e familiari, valutazioni psicodiagnostiche (ADHD, DSA) e consulenza forense (CTP).',
     fullBio: '«C’è un privilegio raro nell’ascoltare, per la prima volta, una storia che non ha mai osato dirsi a voce alta. Ogni sintomo ha un senso: comprenderlo permette di trasformare ciò che oggi limita in qualcosa che può evolvere.» La Dr.ssa Beatrice Scutieri è Psicologa iscritta all’Albo della Regione Lombardia, attualmente in perfezionamento accademico in Psicoterapia a orientamento psicoanalitico lacaniano presso l’Istituto Freudiano per la clinica, la terapia e la scienza. Riceve in presenza presso lo Studio Professionale 4M di Bollate e online in tutta Italia, rivolgendosi a bambini, adolescenti, giovani adulti, adulti e coppie, oltre a offrire supporto ai genitori per accompagnare i più giovani nei contesti di vita, scolastici e familiari. Nel suo lavoro coniuga la conoscenza clinica e gli strumenti di valutazione psicodiagnostica con l’attenzione alla singolarità di ogni persona: la diagnosi è intesa non come un’etichetta definitoria, ma come uno strumento utile a comprendere le difficoltà e orientare interventi mirati. Guidata dall’orientamento psicoanalitico lacaniano, valorizza lo spazio di parola e di ascolto — prestando attenzione anche ai non detti e alle dinamiche che si ripetono — per accompagnare la persona a dare significato alla propria esperienza e trovare un rapporto diverso con ciò che la fa soffrire. Ha maturato esperienze in contesti clinici, educativi e scolastici, svolgendo tirocini presso Jonas Onlus Milano (di Massimo Recalcati), ADES – Associazione Diabete e Solidarietà e presso il centro Parole in Movimento – Diagnosi, Terapia e Cura, specializzato nella valutazione diagnostica delle condizioni del neurosviluppo (ADHD, DSA, disturbi dello spettro autistico e plusdotazione). Come psicologa scolastica e docente di sostegno nella scuola secondaria di primo grado, ha progettato interventi di mentoring e percorsi educativi individualizzati per il disagio adolescenziale e l’inclusione. Nell’attività privata si occupa inoltre di screening neuropsicologico, percorsi di potenziamento rivolti a bambini e adulti e Psicologia Giuridica e Forense in qualità di Consulente Tecnico di Parte (CTP) con formazione specialistica anche come CTU.',
     bioParagraphs: [
@@ -658,6 +669,7 @@ export const PROFESSIONISTI: Professional[] = [
     phone: '375 8761376',
     mioDottoreUrl: 'https://www.miodottore.it/profilo/giulia-gentile',
     photoUrl: '/images/giuliagentile.webp',
+    photoThumbnailUrl: '/images/thumbnails/giuliagentile.webp',
     shortDescription: 'Psicologa Clinica iscritta all’Ordine degli Psicologi della Lombardia (N° 28213). Percorsi psicologici ad orientamento sistemico-relazionale per adolescenti, giovani adulti, adulti, coppie e famiglie.',
     fullBio: 'La Dr.ssa Giulia Gentile è Psicologa Clinica, iscritta all’Ordine degli Psicologi della Lombardia (N° 28213). Presso lo Studio Professionale 4M a Bollate si occupa di sostegno e percorsi psicologici ad orientamento sistemico-relazionale, rivolgendosi ad adolescenti, giovani adulti, adulti, coppie e famiglie. Attraverso il lavoro clinico aiuta le persone a comprendere e superare momenti di difficoltà, blocchi evolutivi o conflitti relazionali che possono presentarsi nelle diverse fasi della vita. Il suo obiettivo è offrire uno spazio d’ascolto sicuro e personalizzato per valorizzare le risorse di ciascuno e ritrovare un nuovo equilibrio.',
     bioParagraphs: [

@@ -15,7 +15,7 @@ export const HolisticEmblem: React.FC<HolisticEmblemProps> = ({
       style={{ width: `${size}px`, height: `${size}px` }}
     >
       <img
-        src="/images/logo/holistic-emblem.png"
+        src="/images/logo/holistic-emblem.webp"
         alt="Emblema olistico e simbolo ufficiale di Studio Professionale 4M a Bollate"
         className="w-full h-full object-contain drop-shadow-md"
         loading="lazy"
