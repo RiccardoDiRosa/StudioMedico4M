@@ -53,7 +53,7 @@ export const ProfessionalCard: React.FC<ProfessionalCardProps> = ({
 
         {/* Name and Title */}
         <div className="mb-1.5 sm:mb-2">
-          <span className="text-[10px] sm:text-xs text-[#039be5] font-semibold block leading-tight">
+          <span className="text-[10px] sm:text-xs text-[#0277bd] font-semibold block leading-tight">
             {professional.title}
           </span>
           <h3 className="text-xs sm:text-lg font-bold sm:font-semibold text-[#01579b] group-hover:text-[#0277bd] transition-colors font-sans leading-tight">
@@ -130,7 +130,7 @@ export const ProfessionalCard: React.FC<ProfessionalCardProps> = ({
       {/* Action CTA */}
       <div className="pt-2 sm:pt-4 border-t border-[#b3e5fc]/50 flex items-center justify-between text-[11px] sm:text-xs">
         <span className="hidden sm:inline text-xs text-[#0277bd] font-medium">Sede di Bollate</span>
-        <span className="sm:hidden text-[10px] text-slate-400">Bollate</span>
+        <span className="sm:hidden text-[10px] text-slate-600">Bollate</span>
         <button
           type="button"
           onClick={(e) => {

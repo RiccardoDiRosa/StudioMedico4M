@@ -1,15 +1,16 @@
-import React, { useState, useEffect, useRef } from 'react';
+import React, { Suspense, lazy, useState, useEffect, useRef } from 'react';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
 import { HomePage } from './pages/HomePage';
-import { LoStudioPage } from './pages/LoStudioPage';
-import { ContattiPage } from './pages/ContattiPage';
-import { ProfessionistiListPage } from './pages/ProfessionistiListPage';
-import { ProfessionistaDetailPage } from './pages/ProfessionistaDetailPage';
-import { PrivacyPolicyPage } from './pages/PrivacyPolicyPage';
-import { CookiePolicyPage } from './pages/CookiePolicyPage';
-import { NotFoundPage } from './pages/NotFoundPage';
 import { PROFESSIONISTI } from './data/professionisti';
+
+const LoStudioPage = lazy(() => import('./pages/LoStudioPage').then(({ LoStudioPage }) => ({ default: LoStudioPage })));
+const ContattiPage = lazy(() => import('./pages/ContattiPage').then(({ ContattiPage }) => ({ default: ContattiPage })));
+const ProfessionistiListPage = lazy(() => import('./pages/ProfessionistiListPage').then(({ ProfessionistiListPage }) => ({ default: ProfessionistiListPage })));
+const ProfessionistaDetailPage = lazy(() => import('./pages/ProfessionistaDetailPage').then(({ ProfessionistaDetailPage }) => ({ default: ProfessionistaDetailPage })));
+const PrivacyPolicyPage = lazy(() => import('./pages/PrivacyPolicyPage').then(({ PrivacyPolicyPage }) => ({ default: PrivacyPolicyPage })));
+const CookiePolicyPage = lazy(() => import('./pages/CookiePolicyPage').then(({ CookiePolicyPage }) => ({ default: CookiePolicyPage })));
+const NotFoundPage = lazy(() => import('./pages/NotFoundPage').then(({ NotFoundPage }) => ({ default: NotFoundPage })));
 
 export default function App() {
   const [currentPath, setCurrentPath] = useState<string>(() => {
@@ -191,7 +192,9 @@ export default function App() {
     <div className="min-h-screen flex flex-col bg-[#f4f9fd] selection:bg-[#b3e5fc] selection:text-[#01579b]">
       <Header currentPath={activeNavPath} onNavigate={navigateTo} />
       <main id="main-content" className="flex-1">
-        {renderCurrentPage()}
+        <Suspense fallback={<div className="min-h-[40vh]" aria-hidden="true" />}>
+          {renderCurrentPage()}
+        </Suspense>
       </main>
       <Footer onNavigate={navigateTo} />
     </div>

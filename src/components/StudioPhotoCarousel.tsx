@@ -122,13 +122,22 @@ export const StudioPhotoCarousel: React.FC = () => {
             key={photo.id}
             type="button"
             onClick={() => goToSlide(index)}
-            className={`h-1.5 transition-all duration-300 rounded-full focus-ring ${
+            className={`group flex h-6 items-center justify-center transition-all duration-300 focus-ring ${
               index === currentIndex
-                ? 'w-10 bg-gradient-to-r from-[#01579b] to-[#039be5]'
-                : 'w-2.5 bg-slate-300 hover:bg-[#039be5]/60'
+                ? 'w-10'
+                : 'w-6'
             }`}
             aria-label={`Vai a foto ${index + 1}: ${photo.title}`}
-          />
+          >
+            <span
+              aria-hidden="true"
+              className={`h-1.5 rounded-full transition-colors ${
+                index === currentIndex
+                  ? 'w-10 bg-gradient-to-r from-[#01579b] to-[#039be5]'
+                  : 'w-2.5 bg-slate-300 group-hover:bg-[#039be5]/60'
+              }`}
+            />
+          </button>
         ))}
       </div>
     </div>

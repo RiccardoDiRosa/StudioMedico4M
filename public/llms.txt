@@ -1,0 +1,16 @@
+# Studio Professionale 4M
+
+> Sito informativo dello Studio 4M a Bollate (Milano). Presso la sede operano professionisti indipendenti; non esiste una segreteria centralizzata e ciascun professionista gestisce direttamente visite e appuntamenti.
+
+Base URL: https://studiomedico4m.it/
+
+## Pagine principali
+
+- [Home](https://studiomedico4m.it/): presentazione dello studio e panoramica dei servizi.
+- [Lo studio](https://studiomedico4m.it/lo-studio): informazioni sulla sede e sugli ambienti.
+- [Servizi](https://studiomedico4m.it/#servizi): aree specialistiche disponibili.
+- [Professionisti](https://studiomedico4m.it/professionisti): elenco dei professionisti indipendenti.
+- [Contatti](https://studiomedico4m.it/contatti): indicazioni per raggiungere la sede e richiedere informazioni.
+- [Privacy policy](https://studiomedico4m.it/privacy-policy): informativa sul trattamento dei dati personali.
+- [Cookie policy](https://studiomedico4m.it/cookie-policy): informazioni sui cookie.
+- [Sitemap](https://studiomedico4m.it/sitemap.xml): elenco delle pagine pubbliche.

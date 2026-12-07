@@ -6,7 +6,7 @@ export const STUDIO_SERVICES: ServiceItem[] = [
     slug: 'ortopedia-traumatologia',
     title: 'Ortopedia e Traumatologia',
     flyerOrder: 1,
-    imageUrl: '/images/services/ortopedia-traumatologia.jpg',
+    imageUrl: '/images/services/ortopedia-traumatologia.webp',
     shortDescription: 'Valutazione e inquadramento clinico delle patologie articolari e muscolo-scheletriche, traumi sportivi ed infortuni acuti e cronici.',
     fullDescription: 'Presso lo studio sono disponibili consulenze specialistiche per la prevenzione, la diagnosi e il trattamento conservativo o post-traumatico delle patologie a carico di articolazioni, ossa e legamenti.',
     keyPoints: [
@@ -20,7 +20,7 @@ export const STUDIO_SERVICES: ServiceItem[] = [
     slug: 'agopuntura',
     title: 'Agopuntura',
     flyerOrder: 2,
-    imageUrl: '/images/services/agopuntura.jpg',
+    imageUrl: '/images/services/agopuntura.webp',
     shortDescription: 'Pratica medica tradizionale cinese finalizzata a ristabilire il benessere, ridurre il dolore e potenziare le difese naturali dell’organismo.',
     fullDescription: 'L’agopuntura medica favorisce il ripristino della corretta circolazione di energia e sangue attraverso l’inserimento di aghi sottili lungo i meridiani. Stimolando le difese naturali dell’organismo, tratta efficacemente dolori acuti e cronici, mal di schiena, contratture muscolo-tendinee, cefalee ed emicranie, ma anche allergie, disturbi digestivi, insonnia, ansia, stress, sindrome premestruale e menopausa, con programmi di cura personalizzati.',
     keyPoints: [
@@ -35,7 +35,7 @@ export const STUDIO_SERVICES: ServiceItem[] = [
     slug: 'fisioterapia',
     title: 'Fisioterapia',
     flyerOrder: 3,
-    imageUrl: '/images/services/fisioterapia.jpg',
+    imageUrl: '/images/services/fisioterapia.webp',
     shortDescription: 'Percorsi mirati di riabilitazione motoria, terapia manuale e recupero funzionale per traumi, post-chirurgia e patologie ortopediche.',
     fullDescription: 'Trattamenti mirati al ripristino delle capacità motorie e posturali, sia a seguito di interventi chirurgici o traumi, sia per la cura di dolori cronici della colonna e delle articolazioni.',
     keyPoints: [
@@ -49,7 +49,7 @@ export const STUDIO_SERVICES: ServiceItem[] = [
     slug: 'osteopatia',
     title: 'Osteopatia',
     flyerOrder: 4,
-    imageUrl: '/images/services/osteopatia.jpg',
+    imageUrl: '/images/services/osteopatia.webp',
     shortDescription: 'Approccio manuale globale e non invasivo per individuare e sciogliere tensioni muscolari, articolari e viscerali, favorendo il riequilibrio posturale.',
     fullDescription: 'Attraverso manipolazioni non invasive, l\'osteopatia favorisce il naturale riequilibrio posturale e fasciale, alleviano contratture, cervicalgie, lombalgie e tensioni viscerali.',
     keyPoints: [
@@ -63,7 +63,7 @@ export const STUDIO_SERVICES: ServiceItem[] = [
     slug: 'nutrizione',
     title: 'Nutrizione',
     flyerOrder: 5,
-    imageUrl: '/images/services/nutrizione.jpg',
+    imageUrl: '/images/services/nutrizione.webp',
     shortDescription: 'Consulenze nutrizionali e piani alimentari personalizzati per favorire salute, prevenzione, educazione alimentare ed energia quotidiana.',
     fullDescription: 'Elaborazione di piani alimentari calibrati sullo stile di vita, su condizioni fisiologiche specifiche o su necessità nutrizionali sportive, educando a un rapporto equilibrato con il cibo.',
     keyPoints: [
@@ -77,7 +77,7 @@ export const STUDIO_SERVICES: ServiceItem[] = [
     slug: 'plantari-su-misura',
     title: 'Plantari su Misura',
     flyerOrder: 6,
-    imageUrl: '/images/services/plantari-su-misura.jpg',
+    imageUrl: '/images/services/plantari-su-misura.webp',
     shortDescription: 'Esame biomeccanico del piede e realizzazione di ortesi plantari personalizzate per migliorare l’appoggio, il passo e la postura.',
     fullDescription: 'Valutazione della biomeccanica del piede e della deambulazione per la progettazione di plantari individuali adatti alle attività quotidiane, lavorative o sportive.',
     keyPoints: [
@@ -91,7 +91,7 @@ export const STUDIO_SERVICES: ServiceItem[] = [
     slug: 'supporto-psicologico',
     title: 'Supporto Psicologico',
     flyerOrder: 7,
-    imageUrl: '/images/services/supporto-psicologico.jpg',
+    imageUrl: '/images/services/supporto-psicologico.webp',
     shortDescription: 'Spazio riservato di ascolto e consulenza per affrontare momenti di cambiamento, ansia, stress e difficoltà emotive o relazionali.',
     fullDescription: 'Colloqui clinici per adulti, adolescenti o coppie, orientati all\'elaborazione di difficoltà personali o relazionali e al consolidamento delle risorse psicologiche individuali.',
     keyPoints: [
@@ -105,7 +105,7 @@ export const STUDIO_SERVICES: ServiceItem[] = [
     slug: 'naturopatia-riflessologia',
     title: 'Naturopatia e Riflessologia Plantare',
     flyerOrder: 8,
-    imageUrl: '/images/services/naturopatia-riflessologia.jpg',
+    imageUrl: '/images/services/naturopatia-riflessologia.webp',
     shortDescription: 'Trattamenti olistici e stimolazione dei punti riflessi del piede per sciogliere le tensioni e stimolare i naturali processi di riequilibrio.',
     fullDescription: 'Percorsi naturali che integrano la stimolazione dei punti riflessi del piede e consigli di riequilibrio naturopatico per sciogliere tensioni e ritrovare vitalità.',
     keyPoints: [

@@ -121,11 +121,11 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               Informazioni e Prenotazioni
             </h3>
             <div className="bg-[#0277bd]/50 rounded-xl sm:rounded-2xl p-2.5 sm:p-4 border border-[#039be5]/40 text-[11px] sm:text-xs text-sky-100 space-y-1 sm:space-y-2 backdrop-blur-xs">
-              <div className="flex items-center gap-1.5 sm:gap-2 text-[#b3e5fc] font-semibold">
+              <div className="flex items-center gap-1.5 sm:gap-2 text-white font-semibold">
                 <HeartPulse className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0 text-[#039be5]" />
                 <span>Gestione autonoma</span>
               </div>
-              <p className="leading-relaxed text-sky-100/90">
+              <p className="leading-relaxed text-white">
                 Senza segreteria centralizzata. Visite e appuntamenti gestiti direttamente dai singoli professionisti.
               </p>
             </div>
@@ -136,7 +136,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
         <div className="my-3 sm:my-8 border-t border-[#0277bd]" />
 
         {/* Bottom bar with legal notices & copyright */}
-        <div className="flex flex-col sm:flex-row items-center justify-between gap-2 sm:gap-4 text-[10px] sm:text-xs text-sky-200/80 text-center sm:text-left">
+        <div className="flex flex-col sm:flex-row items-center justify-between gap-2 sm:gap-4 text-[10px] sm:text-xs text-sky-100 text-center sm:text-left">
           <p>
             © {new Date().getFullYear()} {STUDIO_CONFIG.name} — Bollate (MI)
           </p>
@@ -161,7 +161,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
 
         {/* Small credit link */}
         <div className="mt-2.5 pt-2 sm:mt-4 sm:pt-3 border-t border-[#0277bd]/40 text-center">
-          <p className="text-[9px] sm:text-[10px] text-sky-200/50">
+          <p className="text-[9px] sm:text-[10px] text-sky-100">
             {' '}
             <a
               href="https://www.linkedin.com/in/riccardo-di-rosa-4b972439a"
