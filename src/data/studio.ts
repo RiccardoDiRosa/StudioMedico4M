@@ -2,7 +2,7 @@ import { StudioConfig } from '../types';
 
 export const STUDIO_CONFIG: StudioConfig = {
   name: 'Studio 4M',
-  payoff: 'Dove mente e corpo ritrovano equilibrio',
+  payoff: 'Dove mente e corpo ritrovano equilibrio · Prova Vito',
   address: 'Via Madonnina 17, 20021 Bollate (MI)',
   street: 'Via Madonnina',
   civic: '17',
